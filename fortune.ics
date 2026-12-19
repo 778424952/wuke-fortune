@@ -5,1154 +5,1728 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:吴锞运势日历
 X-WR-TIMEZONE:Asia/Shanghai
-X-WR-CALDESC:吴锞运势日历（订阅版·滚动90天·每月自动更新）
+X-WR-CALDESC:吴锞运势日历（每日宜忌建议+现实议程·滚动
+ 90天·每月自动更新）
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wuke-fortune-sub-overview@lobster
-DTSTAMP:20261217T071332Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:📅吴锞运势日历（订阅·滚动90天）
-DESCRIPTION:吴锞运势日历·订阅版（滚动未来90天）\n生成
- 日期：2026-12-17（北京时间）\n覆盖：2026-12-17 ~ 2027-03-16\n
- 近期大吉日：12/18丙寅、12/19丁卯、12/30戊寅、1/7丙戌、1
- /15甲午、1/26乙巳、1/27丙午、1/28丁未、2/4甲寅、2/7丁巳
- 、2/8戊午、2/16丙寅\n近期防守日：12/24壬申、12/25癸酉、
- 1/5甲申、1/17丙申、1/20己亥、1/21庚子、1/29戊申、2/1辛亥
- 、2/2壬子、2/3癸丑、2/10庚申、2/13癸亥\n用神：火＞燥土
- (戌未戊)＞木；忌：水＞金＞湿土。命理信号参考，非
- 统计概率。
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:wuke-fortune-20261217@lobster
-DTSTAMP:20261217T071332Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:⚪乙丑·平｜贵人
-DESCRIPTION:2026-12-17 乙丑日（庚子月）\n评级：平（信号分
- 0）\n十神：乙=偏印\n标签：贵人\n提示：大吉/偏吉日宜
- 主动（见贵人/谈合作/落地）；防守日忌借贷担保投资
- ，护心血管睡眠肾泌尿。
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:wuke-fortune-20261218@lobster
-DTSTAMP:20261217T071332Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:🔥丙寅·大吉｜贵人
-DESCRIPTION:2026-12-18 丙寅日（庚子月）\n评级：大吉（信号
- 分4）\n十神：丙=劫财；寅亥合木·化杀为印（贵人解围
- ）\n标签：贵人\n提示：大吉/偏吉日宜主动（见贵人/谈
- 合作/落地）；防守日忌借贷担保投资，护心血管睡眠肾
- 泌尿。
+DTSTAMP:20261219T144916Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:📅吴锞运势日历（90天·建议+议程）
+DESCRIPTION:吴锞运势日历（滚动未来90天·含每日建议与议
+ 程）\n生成：2026-12-19（北京时间）\n覆盖：2026-12-19 ~ 2027
+ -03-18\n\n近期大吉日：12/19丁卯、12/30戊寅、1/7丙戌、1/15
+ 甲午、1/26乙巳、1/27丙午、1/28丁未、2/4甲寅、2/7丁巳、2
+ /8戊午、2/16丙寅、2/17丁卯、2/28戊寅、3/8丙戌\n近期防守
+ 日：12/24壬申、12/25癸酉、1/5甲申、1/17丙申、1/20己亥、1
+ /21庚子、1/29戊申、2/1辛亥、2/2壬子、2/3癸丑、2/10庚申
+ 、2/13癸亥、2/22壬申、2/23癸酉\n\n【取土】首选 1/7 丙戌
+ 午时（丙火帮身+戌燥土，午戌半合火）；备选 1/28 丁未
+ 、12/26 甲戌、1/19 戊戌。真实截止=1/31出发前（春节2/6在
+ 欧洲）。\n\n【议程】\n12/20 核对法签签证页\n12/21 确认
+ 小猫绝育手术时间\n12/26 取土·备选（甲戌·燥土）\n12/29
+  取土·备选（丁丑·日柱伏吟）\n12/30 开始联系春节猫咪
+ 寄养\n12/31 ★小猫绝育\n1/7 ★★取土·首选（丙戌·午时
+ ）\n1/11 定下猫咪春节寄养\n1/15 软考高项攻坚日\n1/18 办
+ 土耳其电子签\n1/18 抢圣家堂登塔票\n1/19 买齐其余门票
+ 与预约\n1/26 开店合作谈判\n1/27 硬任务/体能挑战窗口\n1/
+ 28 开店资金落定/定投加仓\n1/31 ★行前总核对 + 21:30到天
+ 府T1\n2/1 出发：00:45 TK227 成都天府T1→IST\n2/6 春节（在巴
+ 塞罗那）\n2/14 回程：15:40 抵成都\n\n用神：火＞燥土(戌
+ 未戊)＞木；忌：水＞金＞湿土。命理信号参考，非统计
+ 概率。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20261219@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:🔥丁卯·大吉｜贵人
+SUMMARY:🔥丁卯 大吉｜学习·防口舌
 DESCRIPTION:2026-12-19 丁卯日（庚子月）\n评级：大吉（信号
- 分3）\n十神：丁=比肩\n标签：贵人\n提示：大吉/偏吉日
- 宜主动（见贵人/谈合作/落地）；防守日忌借贷担保投
- 资，护心血管睡眠肾泌尿。
+ 分3）\n结构：丁=比肩\n标签：贵人\n\n【今日主题】印星
+ 贵人·宜学\n【宜】\n· 比劫帮身：自己出面、主动争取\
+ n· 学习、看课、写材料\n· 请教长辈/老师\n· 温和有氧\
+ n【忌】卯子刑：忌争执、忌情绪对话\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20261220@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-SUMMARY:⚪戊辰·平｜机遇
+SUMMARY:⚪戊辰 平｜收尾·做减法
 DESCRIPTION:2026-12-20 戊辰日（庚子月）\n评级：平（信号分
- 0）\n十神：戊=伤官\n标签：机遇\n提示：大吉/偏吉日宜
- 主动（见贵人/谈合作/落地）；防守日忌借贷担保投资
- ，护心血管睡眠肾泌尿。
+ 0）\n结构：戊=伤官\n标签：机遇\n\n【今日主题】湿土水
+ 旺·宜收\n【宜】\n· 伤官透干：输出/表达/技艺变现\n· 
+ 收尾、归档、做减法\n· 轻活动，别加练\n· 早睡\n【忌
+ 】辰辰刑：忌反复纠缠同一件事、忌大额决策\n\n【今日
+ 议程】\n▶ 核对法签签证页：姓名拼写/护照号/有效期
+ 起止/停留天数/入境次数(MULT)，必须覆盖2/1-2/14全程。有
+ 错立刻联系TLS更正。\n
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wuke-agenda-20261220-0@lobster
+DTSTAMP:20261219T144916Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:📌核对法签签证页
+DESCRIPTION:2026-12-20 戊辰日（平）\n姓名拼写/护照号/有效
+ 期起止/停留天数/入境次数(MULT)，必须覆盖2/1-2/14全程。
+ 有错立刻联系TLS更正。\n\n当日主题：湿土水旺·宜收\n
+ 忌：辰辰刑：忌反复纠缠同一件事、忌大额决策
+TRANSP:TRANSPARENT
+CATEGORIES:行程待办
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📌核对法签签证页
+TRIGGER:-PT15H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20261221@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-SUMMARY:🌤己巳·偏吉｜冲/机遇
+SUMMARY:🌤己巳 偏吉｜谈合作
 DESCRIPTION:2026-12-21 己巳日（庚子月）\n评级：偏吉（信号
- 分1）\n十神：己=食神；巳亥冲·帝旺根（动中帮身）\n
- 标签：冲/机遇\n提示：大吉/偏吉日宜主动（见贵人/谈
- 合作/落地）；防守日忌借贷担保投资，护心血管睡眠肾
- 泌尿。
+ 分1）\n结构：己=食神；巳亥冲·帝旺根（动中帮身）\n
+ 标签：冲/机遇\n\n【今日主题】财局引动·宜谈合作\n【
+ 宜】\n· 己土湿土：节奏放慢，别硬撑\n· 谈合作（尤其
+ 属蛇、属鸡的人）\n· 供应商/加盟条件沟通\n· 帝旺帮
+ 身，宜主动出击\n【忌】巳亥冲：忌远行奔波、忌与人
+ 硬碰\n\n【今日议程】\n▶ 确认小猫绝育手术时间：12/31
+ 手术：问清当天几点到、术前禁食禁水时长（幼猫需缩
+ 短防低血糖）、术后复查安排在几号（元旦期间医院可
+ 能只值班）。备好航空箱、伊丽莎白圈、术后安静空间
+ 。\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:wuke-agenda-20261221-0@lobster
+DTSTAMP:20261219T144916Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:📌确认小猫绝育手术时间
+DESCRIPTION:2026-12-21 己巳日（偏吉）\n12/31手术：问清当天
+ 几点到、术前禁食禁水时长（幼猫需缩短防低血糖）、
+ 术后复查安排在几号（元旦期间医院可能只值班）。备
+ 好航空箱、伊丽莎白圈、术后安静空间。\n\n当日主题：
+ 财局引动·宜谈合作\n忌：巳亥冲：忌远行奔波、忌与人
+ 硬碰
+TRANSP:TRANSPARENT
+CATEGORIES:行程待办
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📌确认小猫绝育手术时间
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:wuke-fortune-20261222@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-SUMMARY:🌤庚午·偏吉｜冲动/机遇
+SUMMARY:🌤庚午 偏吉｜硬任务/挑战
 DESCRIPTION:2026-12-22 庚午日（庚子月）\n评级：偏吉（信号
- 分1）\n十神：庚=正财；子午冲·禄根逢冲（变动/桃花，
- 动中得机）\n标签：冲动/机遇\n提示：大吉/偏吉日宜主
- 动（见贵人/谈合作/落地）；防守日忌借贷担保投资，
- 护心血管睡眠肾泌尿。
+ 分1）\n结构：庚=正财；子午冲·禄根逢冲（变动/桃花，
+ 动中得机）\n标签：冲动/机遇\n\n【今日主题】冲开七杀
+ ·硬任务窗口\n【宜】\n· 财星透干：与钱相关的事优先\
+ n· 需要一鼓作气的硬任务（12/10 同结构）\n· 体能挑战/
+ 长距离训练\n· 深度工作，趁没人打扰\n【忌】忌当晚熬
+ 夜复盘——白天用掉，晚上早睡\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20261223@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-SUMMARY:⚪辛未·平｜开财库/机遇
+SUMMARY:⚪辛未 平｜动钱/定投
 DESCRIPTION:2026-12-23 辛未日（庚子月）\n评级：平（信号分
- 0）\n十神：辛=偏财；丑未冲·开财库（钱财/资产大进大
- 出）\n标签：开财库/机遇\n提示：大吉/偏吉日宜主动（
- 见贵人/谈合作/落地）；防守日忌借贷担保投资，护心
- 血管睡眠肾泌尿。
+ 0）\n结构：辛=偏财；丑未冲·开财库（钱财/资产大进大
+ 出）\n标签：开财库/机遇\n\n【今日主题】冲开财库·宜
+ 动钱\n【宜】\n· 财星透干：与钱相关的事优先\n· 资金
+ 落定、定投加仓、大额支出\n· 开店预算与投入决策\n· 
+ 资产/账目梳理\n【忌】忌把钱借出去、忌情绪化消费\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20261224@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-SUMMARY:💧壬申·凶·防守｜防守/天乙
+SUMMARY:💧壬申 凶·防守｜静守·忌投资
 DESCRIPTION:2026-12-24 壬申日（庚子月）\n评级：凶·防守（
- 信号分-5）\n十神：壬=正官；申子辰三合水局成·七杀会
+ 信号分-5）\n结构：壬=正官；申子辰三合水局成·七杀会
  局攻身（重防守，忌借贷担保投资）\n标签：防守/天乙\
- n提示：大吉/偏吉日宜主动（见贵人/谈合作/落地）；防
- 守日忌借贷担保投资，护心血管睡眠肾泌尿。
+ n\n【今日主题】防守·水局攻身\n【宜】\n· 官杀透干：
+ 压力管控，别接新担子\n· 休息、复盘、整理资料\n· 轻
+ 量活动/散步\n· 早睡，护心血管与肾泌尿\n【忌】忌借
+ 贷担保投资签约、忌摊牌、忌熬夜生冷\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20261225@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-SUMMARY:💧癸酉·凶·防守｜防守/天乙
+SUMMARY:💧癸酉 凶·防守｜办证·谈钱
 DESCRIPTION:2026-12-25 癸酉日（庚子月）\n评级：凶·防守（
- 信号分-4）\n十神：癸=七杀；癸水七杀攻身（重防守日
- ）\n标签：防守/天乙\n提示：大吉/偏吉日宜主动（见贵
- 人/谈合作/落地）；防守日忌借贷担保投资，护心血管
- 睡眠肾泌尿。
+ 信号分-4）\n结构：癸=七杀；癸水七杀攻身（重防守日
+ ）\n标签：防守/天乙\n\n【今日主题】财局+天乙·宜文书
+ \n【宜】\n· 官杀透干：压力管控，别接新担子\n· 办证
+ 件/签证/文书类事项\n· 谈钱、对账、下单\n· 找属鸡的
+ 人聊合作\n【忌】忌贪多铺摊子（财旺易坏印）\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20261226@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:🌤甲戌·偏吉｜刑/贵人/机遇
+SUMMARY:🌤甲戌 偏吉｜落地·取土
 DESCRIPTION:2026-12-26 甲戌日（庚子月）\n评级：偏吉（信号
- 分2）\n十神：甲=正印；戌丑刑·燥土火库（利落地，防
- 文书摩擦）\n标签：刑/贵人/机遇\n提示：大吉/偏吉日宜
- 主动（见贵人/谈合作/落地）；防守日忌借贷担保投资
- ，护心血管睡眠肾泌尿。
+ 分2）\n结构：甲=正印；戌丑刑·燥土火库（利落地，防
+ 文书摩擦）\n标签：刑/贵人/机遇\n\n【今日主题】燥土
+ 火库·宜落地\n【宜】\n· 印星透干：学习/考试/文书最
+ 有力\n· 实地考察、选址、动土取土\n· 把方案变成动作
+ \n· 体力型执行工作\n【忌】戌丑刑：忌签合同/文书定
+ 稿，防口舌摩擦\n\n【今日议程】\n▶ 取土·备选（甲戌
+ ·燥土）：12月内最好的燥土日。午时11:00-13:00取，高地
+ 干黄土，红布包，放西南或正南。\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:wuke-agenda-20261226-0@lobster
+DTSTAMP:20261219T144916Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:📌取土·备选（甲戌·燥土）
+DESCRIPTION:2026-12-26 甲戌日（偏吉）\n12月内最好的燥土日
+ 。午时11:00-13:00取，高地干黄土，红布包，放西南或正
+ 南。\n\n当日主题：燥土火库·宜落地\n忌：戌丑刑：忌
+ 签合同/文书定稿，防口舌摩擦
+TRANSP:TRANSPARENT
+CATEGORIES:行程待办
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📌取土·备选（甲戌·燥土）
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:wuke-fortune-20261227@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:🌧乙亥·偏凶｜天乙/贵人/水旺
+SUMMARY:🌧乙亥 偏凶｜静守·护腰肾
 DESCRIPTION:2026-12-27 乙亥日（庚子月）\n评级：偏凶（信号
- 分-1）\n十神：乙=偏印\n标签：天乙/贵人/水旺\n提示：
- 大吉/偏吉日宜主动（见贵人/谈合作/落地）；防守日忌
- 借贷担保投资，护心血管睡眠肾泌尿。
+ 分-1）\n结构：乙=偏印\n标签：天乙/贵人/水旺\n\n【今日
+ 主题】水旺·宜静\n【宜】\n· 印星透干：学习/考试/文
+ 书最有力\n· 室内静态工作、整理归档\n· 温和拉伸、早
+ 睡\n· 喝温水，护腰肾\n【忌】忌大额支出与担保、忌冷
+ 饮久坐、忌熬夜\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20261228@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:⚪丙子·平｜天乙/贵人/水旺
+SUMMARY:⚪丙子 平｜静守·早睡
 DESCRIPTION:2026-12-28 丙子日（庚子月）\n评级：平（信号分
- 0）\n十神：丙=劫财\n标签：天乙/贵人/水旺\n提示：大吉
- /偏吉日宜主动（见贵人/谈合作/落地）；防守日忌借贷
- 担保投资，护心血管睡眠肾泌尿。
+ 0）\n结构：丙=劫财\n标签：天乙/贵人/水旺\n\n【今日主
+ 题】水旺·宜静\n【宜】\n· 比劫帮身：自己出面、主动
+ 争取\n· 室内静态工作、整理归档\n· 温和拉伸、早睡\n
+ · 喝温水，护腰肾\n【忌】忌大额支出与担保、忌冷饮
+ 久坐、忌熬夜\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20261229@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:🌤丁丑·偏吉｜贵人
+SUMMARY:🌤丁丑 偏吉｜梳理·勿定论
 DESCRIPTION:2026-12-29 丁丑日（庚子月）\n评级：偏吉（信号
- 分1）\n十神：丁=比肩\n标签：贵人\n提示：大吉/偏吉日
- 宜主动（见贵人/谈合作/落地）；防守日忌借贷担保投
- 资，护心血管睡眠肾泌尿。
+ 分1）\n结构：丁=比肩\n标签：贵人\n\n【今日主题】夫妻
+ 宫伏吟·宜梳理\n【宜】\n· 比劫帮身：自己出面、主动
+ 争取\n· 把感情/钱的想法写下来梳理\n· 沟通规划，不
+ 做定论\n· 独处安静，减少反复内耗\n【忌】忌摊牌逼表
+ 态、忌定重大结论（丑月尤甚）\n\n【今日议程】\n▶ 取
+ 土·备选（丁丑·日柱伏吟）：知识库原首选，取「伏吟
+ =回归原点」之象。但丑为湿土，五行上不如戌未日。午
+ 时取，高地干黄土，红布包，放西南/正南。\n
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wuke-agenda-20261229-0@lobster
+DTSTAMP:20261219T144916Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:📌取土·备选（丁丑·日柱伏吟）
+DESCRIPTION:2026-12-29 丁丑日（偏吉）\n知识库原首选，取「
+ 伏吟=回归原点」之象。但丑为湿土，五行上不如戌未日
+ 。午时取，高地干黄土，红布包，放西南/正南。\n\n当
+ 日主题：夫妻宫伏吟·宜梳理\n忌：忌摊牌逼表态、忌定
+ 重大结论（丑月尤甚）
+TRANSP:TRANSPARENT
+CATEGORIES:行程待办
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📌取土·备选（丁丑·日柱伏吟）
+TRIGGER:-PT15H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20261230@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:🔥戊寅·大吉｜贵人/机遇
+SUMMARY:🔥戊寅 大吉｜见贵人·谈事
 DESCRIPTION:2026-12-30 戊寅日（庚子月）\n评级：大吉（信号
- 分3）\n十神：戊=伤官；寅亥合木·化杀为印（贵人解围
- ）\n标签：贵人/机遇\n提示：大吉/偏吉日宜主动（见贵
- 人/谈合作/落地）；防守日忌借贷担保投资，护心血管
- 睡眠肾泌尿。
+ 分3）\n结构：戊=伤官；寅亥合木·化杀为印（贵人解围
+ ）\n标签：贵人/机遇\n\n【今日主题】贵人解围·宜见人\
+ n【宜】\n· 伤官透干：输出/表达/技艺变现\n· 见贵人、
+ 请教前辈、谈合作\n· 谈价钱、定服务\n· 启动需要他人
+ 帮忙的事\n【忌】忌独自硬扛、忌闭门造车\n\n【今日议
+ 程】\n▶ 开始联系春节猫咪寄养：戊寅大吉+寅亥合贵人
+ ，宜见人谈事。春节是寄养高峰，好位置要提前一个月
+ 订。2/1-2/14出国14天，寄养或上门喂养现在就该定。\n
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wuke-agenda-20261230-0@lobster
+DTSTAMP:20261219T144916Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:📌开始联系春节猫咪寄养
+DESCRIPTION:2026-12-30 戊寅日（大吉）\n戊寅大吉+寅亥合贵
+ 人，宜见人谈事。春节是寄养高峰，好位置要提前一个
+ 月订。2/1-2/14出国14天，寄养或上门喂养现在就该定。\n\
+ n当日主题：贵人解围·宜见人\n忌：忌独自硬扛、忌闭
+ 门造车
+TRANSP:TRANSPARENT
+CATEGORIES:行程待办
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📌开始联系春节猫咪寄养
+TRIGGER:-PT15H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20261231@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:⚪己卯·平｜贵人/机遇
+SUMMARY:⚪己卯 平｜学习·防口舌
 DESCRIPTION:2026-12-31 己卯日（庚子月）\n评级：平（信号分
- 0）\n十神：己=食神\n标签：贵人/机遇\n提示：大吉/偏吉
- 日宜主动（见贵人/谈合作/落地）；防守日忌借贷担保
- 投资，护心血管睡眠肾泌尿。
+ 0）\n结构：己=食神\n标签：贵人/机遇\n\n【今日主题】
+ 印星贵人·宜学\n【宜】\n· 己土湿土：节奏放慢，别硬
+ 撑\n· 学习、看课、写材料\n· 请教长辈/老师\n· 温和有
+ 氧\n【忌】卯子刑：忌争执、忌情绪对话\n\n【今日议程
+ 】\n▶ ★小猫绝育：术前禁食8-12h、禁水2-4h（以医嘱为
+ 准，幼猫缩短）。术后伊丽莎白圈防舔，安静空间。母
+ 猫恢复7-10天/公猫2-3天，到2/1出发时间充足。\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:wuke-agenda-20261231-0@lobster
+DTSTAMP:20261219T144916Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:📌★小猫绝育
+DESCRIPTION:2026-12-31 己卯日（平）\n术前禁食8-12h、禁水2-4h
+ （以医嘱为准，幼猫缩短）。术后伊丽莎白圈防舔，安
+ 静空间。母猫恢复7-10天/公猫2-3天，到2/1出发时间充足
+ 。\n\n当日主题：印星贵人·宜学\n忌：卯子刑：忌争执
+ 、忌情绪对话
+TRANSP:TRANSPARENT
+CATEGORIES:行程待办
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📌★小猫绝育
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:wuke-fortune-20270101@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:🌧庚辰·偏凶｜机遇
+SUMMARY:🌧庚辰 偏凶｜收尾·做减法
 DESCRIPTION:2027-01-01 庚辰日（庚子月）\n评级：偏凶（信号
- 分-2）\n十神：庚=正财\n标签：机遇\n提示：大吉/偏吉日
- 宜主动（见贵人/谈合作/落地）；防守日忌借贷担保投
- 资，护心血管睡眠肾泌尿。
+ 分-2）\n结构：庚=正财\n标签：机遇\n\n【今日主题】湿
+ 土水旺·宜收\n【宜】\n· 财星透干：与钱相关的事优先\
+ n· 收尾、归档、做减法\n· 轻活动，别加练\n· 早睡\n【
+ 忌】辰辰刑：忌反复纠缠同一件事、忌大额决策\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270102@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:🌤辛巳·偏吉｜冲/机遇
+SUMMARY:🌤辛巳 偏吉｜谈合作
 DESCRIPTION:2027-01-02 辛巳日（庚子月）\n评级：偏吉（信号
- 分1）\n十神：辛=偏财；巳亥冲·帝旺根（动中帮身）\n
- 标签：冲/机遇\n提示：大吉/偏吉日宜主动（见贵人/谈
- 合作/落地）；防守日忌借贷担保投资，护心血管睡眠肾
- 泌尿。
+ 分1）\n结构：辛=偏财；巳亥冲·帝旺根（动中帮身）\n
+ 标签：冲/机遇\n\n【今日主题】财局引动·宜谈合作\n【
+ 宜】\n· 财星透干：与钱相关的事优先\n· 谈合作（尤其
+ 属蛇、属鸡的人）\n· 供应商/加盟条件沟通\n· 帝旺帮
+ 身，宜主动出击\n【忌】巳亥冲：忌远行奔波、忌与人
+ 硬碰\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270103@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:🌤壬午·偏吉｜冲动
+SUMMARY:🌤壬午 偏吉｜硬任务/挑战
 DESCRIPTION:2027-01-03 壬午日（庚子月）\n评级：偏吉（信号
- 分1）\n十神：壬=正官；子午冲·禄根逢冲（变动/桃花，
- 动中得机）\n标签：冲动\n提示：大吉/偏吉日宜主动（
- 见贵人/谈合作/落地）；防守日忌借贷担保投资，护心
- 血管睡眠肾泌尿。
+ 分1）\n结构：壬=正官；子午冲·禄根逢冲（变动/桃花，
+ 动中得机）\n标签：冲动\n\n【今日主题】冲开七杀·硬
+ 任务窗口\n【宜】\n· 官杀透干：压力管控，别接新担子
+ \n· 需要一鼓作气的硬任务（12/10 同结构）\n· 体能挑战
+ /长距离训练\n· 深度工作，趁没人打扰\n【忌】忌当晚
+ 熬夜复盘——白天用掉，晚上早睡\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270104@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-SUMMARY:⚪癸未·平｜开财库/食神制杀/机遇
+SUMMARY:⚪癸未 平｜动钱/定投
 DESCRIPTION:2027-01-04 癸未日（庚子月）\n评级：平（信号分
- 0）\n十神：癸=七杀；丑未冲·开财库（钱财/资产大进大
+ 0）\n结构：癸=七杀；丑未冲·开财库（钱财/资产大进大
  出）；未土制癸杀（压力被制，可用）\n标签：开财库/
- 食神制杀/机遇\n提示：大吉/偏吉日宜主动（见贵人/谈
- 合作/落地）；防守日忌借贷担保投资，护心血管睡眠肾
- 泌尿。
+ 食神制杀/机遇\n\n【今日主题】冲开财库·宜动钱\n【宜
+ 】\n· 官杀透干：压力管控，别接新担子\n· 资金落定、
+ 定投加仓、大额支出\n· 开店预算与投入决策\n· 资产/
+ 账目梳理\n【忌】忌把钱借出去、忌情绪化消费\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270105@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:💧甲申·凶·防守｜防守/天乙/贵人
+SUMMARY:💧甲申 凶·防守｜静守·忌投资
 DESCRIPTION:2027-01-05 甲申日（辛丑月）\n评级：凶·防守（
- 信号分-3）\n十神：甲=正印；申子辰三合水局成·七杀会
+ 信号分-3）\n结构：甲=正印；申子辰三合水局成·七杀会
  局攻身（重防守，忌借贷担保投资）\n标签：防守/天乙/
- 贵人\n提示：大吉/偏吉日宜主动（见贵人/谈合作/落地
- ）；防守日忌借贷担保投资，护心血管睡眠肾泌尿。
+ 贵人\n\n【今日主题】防守·水局攻身\n【宜】\n· 印星透
+ 干：学习/考试/文书最有力\n· 休息、复盘、整理资料\n
+ · 轻量活动/散步\n· 早睡，护心血管与肾泌尿\n【忌】
+ 忌借贷担保投资签约、忌摊牌、忌熬夜生冷\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270106@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:⚪乙酉·平｜天乙/贵人
+SUMMARY:⚪乙酉 平｜办证·谈钱
 DESCRIPTION:2027-01-06 乙酉日（辛丑月）\n评级：平（信号分
- 0）\n十神：乙=偏印\n标签：天乙/贵人\n提示：大吉/偏吉
- 日宜主动（见贵人/谈合作/落地）；防守日忌借贷担保
- 投资，护心血管睡眠肾泌尿。
+ 0）\n结构：乙=偏印\n标签：天乙/贵人\n\n【今日主题】
+ 财局+天乙·宜文书\n【宜】\n· 印星透干：学习/考试/文
+ 书最有力\n· 办证件/签证/文书类事项\n· 谈钱、对账、
+ 下单\n· 找属鸡的人聊合作\n【忌】忌贪多铺摊子（财旺
+ 易坏印）\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270107@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-SUMMARY:🔥丙戌·大吉｜刑/贵人/机遇
+SUMMARY:🔥丙戌 大吉｜落地·取土
 DESCRIPTION:2027-01-07 丙戌日（辛丑月）\n评级：大吉（信号
- 分3）\n十神：丙=劫财；戌丑刑·燥土火库（利落地，防
- 文书摩擦）\n标签：刑/贵人/机遇\n提示：大吉/偏吉日宜
- 主动（见贵人/谈合作/落地）；防守日忌借贷担保投资
- ，护心血管睡眠肾泌尿。
+ 分3）\n结构：丙=劫财；戌丑刑·燥土火库（利落地，防
+ 文书摩擦）\n标签：刑/贵人/机遇\n\n【今日主题】燥土
+ 火库·宜落地\n【宜】\n· 比劫帮身：自己出面、主动争
+ 取\n· 实地考察、选址、动土取土\n· 把方案变成动作\n
+ · 体力型执行工作\n【忌】戌丑刑：忌签合同/文书定稿
+ ，防口舌摩擦\n\n【今日议程】\n▶ ★★取土·首选（丙
+ 戌·午时）：本月最合取土的一天：丙火帮身+戌为燥土
+ 火库，且午时午戌半合火局，火暖燥土。午时11:00-13:00
+ ，高地干黄土，红布包，放西南或正南。\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:wuke-agenda-20270107-0@lobster
+DTSTAMP:20261219T144916Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:📌★★取土·首选（丙戌·午时）
+DESCRIPTION:2027-01-07 丙戌日（大吉）\n本月最合取土的一天
+ ：丙火帮身+戌为燥土火库，且午时午戌半合火局，火暖
+ 燥土。午时11:00-13:00，高地干黄土，红布包，放西南或
+ 正南。\n\n当日主题：燥土火库·宜落地\n忌：戌丑刑：
+ 忌签合同/文书定稿，防口舌摩擦
+TRANSP:TRANSPARENT
+CATEGORIES:行程待办
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📌★★取土·首选（丙戌·午时）
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:wuke-fortune-20270108@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-SUMMARY:⚪丁亥·平｜天乙/贵人/水旺
+SUMMARY:⚪丁亥 平｜静守·护腰肾
 DESCRIPTION:2027-01-08 丁亥日（辛丑月）\n评级：平（信号分
- 0）\n十神：丁=比肩\n标签：天乙/贵人/水旺\n提示：大吉
- /偏吉日宜主动（见贵人/谈合作/落地）；防守日忌借贷
- 担保投资，护心血管睡眠肾泌尿。
+ 0）\n结构：丁=比肩\n标签：天乙/贵人/水旺\n\n【今日主
+ 题】水旺·宜静\n【宜】\n· 比劫帮身：自己出面、主动
+ 争取\n· 室内静态工作、整理归档\n· 温和拉伸、早睡\n
+ · 喝温水，护腰肾\n【忌】忌大额支出与担保、忌冷饮
+ 久坐、忌熬夜\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270109@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
-SUMMARY:🌧戊子·偏凶｜天乙/机遇/水旺
+SUMMARY:🌧戊子 偏凶｜静守·早睡
 DESCRIPTION:2027-01-09 戊子日（辛丑月）\n评级：偏凶（信号
- 分-1）\n十神：戊=伤官\n标签：天乙/机遇/水旺\n提示：
- 大吉/偏吉日宜主动（见贵人/谈合作/落地）；防守日忌
- 借贷担保投资，护心血管睡眠肾泌尿。
+ 分-1）\n结构：戊=伤官\n标签：天乙/机遇/水旺\n\n【今日
+ 主题】水旺·宜静\n【宜】\n· 伤官透干：输出/表达/技
+ 艺变现\n· 室内静态工作、整理归档\n· 温和拉伸、早睡
+ \n· 喝温水，护腰肾\n【忌】忌大额支出与担保、忌冷饮
+ 久坐、忌熬夜\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270110@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-SUMMARY:🌧己丑·偏凶｜机遇
+SUMMARY:🌧己丑 偏凶｜梳理·勿定论
 DESCRIPTION:2027-01-10 己丑日（辛丑月）\n评级：偏凶（信号
- 分-2）\n十神：己=食神\n标签：机遇\n提示：大吉/偏吉日
- 宜主动（见贵人/谈合作/落地）；防守日忌借贷担保投
- 资，护心血管睡眠肾泌尿。
+ 分-2）\n结构：己=食神\n标签：机遇\n\n【今日主题】夫
+ 妻宫伏吟·宜梳理\n【宜】\n· 己土湿土：节奏放慢，别
+ 硬撑\n· 把感情/钱的想法写下来梳理\n· 沟通规划，不
+ 做定论\n· 独处安静，减少反复内耗\n【忌】忌摊牌逼表
+ 态、忌定重大结论（丑月尤甚）\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270111@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
-SUMMARY:🌤庚寅·偏吉｜贵人/机遇
+SUMMARY:🌤庚寅 偏吉｜见贵人·谈事
 DESCRIPTION:2027-01-11 庚寅日（辛丑月）\n评级：偏吉（信号
- 分1）\n十神：庚=正财；寅亥合木·化杀为印（贵人解围
- ）\n标签：贵人/机遇\n提示：大吉/偏吉日宜主动（见贵
- 人/谈合作/落地）；防守日忌借贷担保投资，护心血管
- 睡眠肾泌尿。
+ 分1）\n结构：庚=正财；寅亥合木·化杀为印（贵人解围
+ ）\n标签：贵人/机遇\n\n【今日主题】贵人解围·宜见人\
+ n【宜】\n· 财星透干：与钱相关的事优先\n· 见贵人、
+ 请教前辈、谈合作\n· 谈价钱、定服务\n· 启动需要他人
+ 帮忙的事\n【忌】忌独自硬扛、忌闭门造车\n\n【今日议
+ 程】\n▶ 定下猫咪春节寄养：庚金正财透+寅亥合贵人，
+ 谈价钱定服务最顺。签合同、付定金、确认接送与喂养
+ 细节。\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:wuke-agenda-20270111-0@lobster
+DTSTAMP:20261219T144916Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:📌定下猫咪春节寄养
+DESCRIPTION:2027-01-11 庚寅日（偏吉）\n庚金正财透+寅亥合
+ 贵人，谈价钱定服务最顺。签合同、付定金、确认接送
+ 与喂养细节。\n\n当日主题：贵人解围·宜见人\n忌：忌
+ 独自硬扛、忌闭门造车
+TRANSP:TRANSPARENT
+CATEGORIES:行程待办
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📌定下猫咪春节寄养
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:wuke-fortune-20270112@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-SUMMARY:⚪辛卯·平｜贵人/机遇
+SUMMARY:⚪辛卯 平｜学习·防口舌
 DESCRIPTION:2027-01-12 辛卯日（辛丑月）\n评级：平（信号分
- 0）\n十神：辛=偏财\n标签：贵人/机遇\n提示：大吉/偏吉
- 日宜主动（见贵人/谈合作/落地）；防守日忌借贷担保
- 投资，护心血管睡眠肾泌尿。
+ 0）\n结构：辛=偏财\n标签：贵人/机遇\n\n【今日主题】
+ 印星贵人·宜学\n【宜】\n· 财星透干：与钱相关的事优
+ 先\n· 学习、看课、写材料\n· 请教长辈/老师\n· 温和有
+ 氧\n【忌】卯子刑：忌争执、忌情绪对话\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270113@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:🌧壬辰·偏凶
+SUMMARY:🌧壬辰 偏凶｜收尾·做减法
 DESCRIPTION:2027-01-13 壬辰日（辛丑月）\n评级：偏凶（信号
- 分-2）\n十神：壬=正官\n标签：—\n提示：大吉/偏吉日宜
- 主动（见贵人/谈合作/落地）；防守日忌借贷担保投资
- ，护心血管睡眠肾泌尿。
+ 分-2）\n结构：壬=正官\n标签：—\n\n【今日主题】湿土
+ 水旺·宜收\n【宜】\n· 官杀透干：压力管控，别接新担
+ 子\n· 收尾、归档、做减法\n· 轻活动，别加练\n· 早睡\
+ n【忌】辰辰刑：忌反复纠缠同一件事、忌大额决策\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270114@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-SUMMARY:⚪癸巳·平｜冲
+SUMMARY:⚪癸巳 平｜谈合作
 DESCRIPTION:2027-01-14 癸巳日（辛丑月）\n评级：平（信号分
- 0）\n十神：癸=七杀；巳亥冲·帝旺根（动中帮身）\n标
- 签：冲\n提示：大吉/偏吉日宜主动（见贵人/谈合作/落
- 地）；防守日忌借贷担保投资，护心血管睡眠肾泌尿。
+ 0）\n结构：癸=七杀；巳亥冲·帝旺根（动中帮身）\n标
+ 签：冲\n\n【今日主题】财局引动·宜谈合作\n【宜】\n· 
+ 官杀透干：压力管控，别接新担子\n· 谈合作（尤其属
+ 蛇、属鸡的人）\n· 供应商/加盟条件沟通\n· 帝旺帮身
+ ，宜主动出击\n【忌】巳亥冲：忌远行奔波、忌与人硬
+ 碰\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270115@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-SUMMARY:🔥甲午·大吉｜冲动/贵人
+SUMMARY:🔥甲午 大吉｜硬任务/挑战
 DESCRIPTION:2027-01-15 甲午日（辛丑月）\n评级：大吉（信号
- 分3）\n十神：甲=正印；子午冲·禄根逢冲（变动/桃花，
- 动中得机）\n标签：冲动/贵人\n提示：大吉/偏吉日宜主
- 动（见贵人/谈合作/落地）；防守日忌借贷担保投资，
- 护心血管睡眠肾泌尿。
+ 分3）\n结构：甲=正印；子午冲·禄根逢冲（变动/桃花，
+ 动中得机）\n标签：冲动/贵人\n\n【今日主题】冲开七杀
+ ·硬任务窗口\n【宜】\n· 印星透干：学习/考试/文书最
+ 有力\n· 需要一鼓作气的硬任务（12/10 同结构）\n· 体能
+ 挑战/长距离训练\n· 深度工作，趁没人打扰\n【忌】忌
+ 当晚熬夜复盘——白天用掉，晚上早睡\n\n【今日议程】
+ \n▶ 软考高项攻坚日：甲木正印透干+午禄+子午冲，本
+ 月印星最有力的一天。模块一项目管理125节占80%分值，
+ 安排大段深度攻坚。\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:wuke-agenda-20270115-0@lobster
+DTSTAMP:20261219T144916Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:📌软考高项攻坚日
+DESCRIPTION:2027-01-15 甲午日（大吉）\n甲木正印透干+午禄+
+ 子午冲，本月印星最有力的一天。模块一项目管理125节
+ 占80%分值，安排大段深度攻坚。\n\n当日主题：冲开七杀
+ ·硬任务窗口\n忌：忌当晚熬夜复盘——白天用掉，晚上
+ 早睡
+TRANSP:TRANSPARENT
+CATEGORIES:行程待办
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📌软考高项攻坚日
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:wuke-fortune-20270116@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:🌤乙未·偏吉｜开财库/贵人/机遇
+SUMMARY:🌤乙未 偏吉｜动钱/定投
 DESCRIPTION:2027-01-16 乙未日（辛丑月）\n评级：偏吉（信号
- 分2）\n十神：乙=偏印；丑未冲·开财库（钱财/资产大进
- 大出）\n标签：开财库/贵人/机遇\n提示：大吉/偏吉日宜
- 主动（见贵人/谈合作/落地）；防守日忌借贷担保投资
- ，护心血管睡眠肾泌尿。
+ 分2）\n结构：乙=偏印；丑未冲·开财库（钱财/资产大进
+ 大出）\n标签：开财库/贵人/机遇\n\n【今日主题】冲开
+ 财库·宜动钱\n【宜】\n· 印星透干：学习/考试/文书最
+ 有力\n· 资金落定、定投加仓、大额支出\n· 开店预算与
+ 投入决策\n· 资产/账目梳理\n【忌】忌把钱借出去、忌
+ 情绪化消费\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270117@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:💧丙申·凶·防守｜防守/天乙/贵人
+SUMMARY:💧丙申 凶·防守｜静守·忌投资
 DESCRIPTION:2027-01-17 丙申日（辛丑月）\n评级：凶·防守（
- 信号分-2）\n十神：丙=劫财；申子辰三合水局成·七杀会
+ 信号分-2）\n结构：丙=劫财；申子辰三合水局成·七杀会
  局攻身（重防守，忌借贷担保投资）\n标签：防守/天乙/
- 贵人\n提示：大吉/偏吉日宜主动（见贵人/谈合作/落地
- ）；防守日忌借贷担保投资，护心血管睡眠肾泌尿。
+ 贵人\n\n【今日主题】防守·水局攻身\n【宜】\n· 比劫帮
+ 身：自己出面、主动争取\n· 休息、复盘、整理资料\n· 
+ 轻量活动/散步\n· 早睡，护心血管与肾泌尿\n【忌】忌
+ 借贷担保投资签约、忌摊牌、忌熬夜生冷\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270118@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
-SUMMARY:🌤丁酉·偏吉｜天乙/贵人
+SUMMARY:🌤丁酉 偏吉｜办证·谈钱
 DESCRIPTION:2027-01-18 丁酉日（辛丑月）\n评级：偏吉（信号
- 分1）\n十神：丁=比肩\n标签：天乙/贵人\n提示：大吉/偏
- 吉日宜主动（见贵人/谈合作/落地）；防守日忌借贷担
- 保投资，护心血管睡眠肾泌尿。
+ 分1）\n结构：丁=比肩\n标签：天乙/贵人\n\n【今日主题
+ 】财局+天乙·宜文书\n【宜】\n· 比劫帮身：自己出面、
+ 主动争取\n· 办证件/签证/文书类事项\n· 谈钱、对账、
+ 下单\n· 找属鸡的人聊合作\n【忌】忌贪多铺摊子（财旺
+ 易坏印）\n\n【今日议程】\n▶ 办土耳其电子签：丁酉日
+ ：比肩帮身+酉为天乙贵人。凭申根签在 evisa.gov.tr 办，
+ 参加Touristanbul用，几分钟出签。\n▶ 抢圣家堂登塔票：
+ 提前到1/18（原目标1/20是己亥防守日）。登塔票会售罄
+ ，尽早下手。2/9-2/12在巴塞罗那。\n
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wuke-agenda-20270118-0@lobster
+DTSTAMP:20261219T144916Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:📌办土耳其电子签
+DESCRIPTION:2027-01-18 丁酉日（偏吉）\n丁酉日：比肩帮身+
+ 酉为天乙贵人。凭申根签在 evisa.gov.tr 办，参加Touristanbu
+ l用，几分钟出签。\n\n当日主题：财局+天乙·宜文书\n忌
+ ：忌贪多铺摊子（财旺易坏印）
+TRANSP:TRANSPARENT
+CATEGORIES:行程待办
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📌办土耳其电子签
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wuke-agenda-20270118-1@lobster
+DTSTAMP:20261219T144916Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:📌抢圣家堂登塔票
+DESCRIPTION:2027-01-18 丁酉日（偏吉）\n提前到1/18（原目标1/
+ 20是己亥防守日）。登塔票会售罄，尽早下手。2/9-2/12在
+ 巴塞罗那。\n\n当日主题：财局+天乙·宜文书\n忌：忌贪
+ 多铺摊子（财旺易坏印）
+TRANSP:TRANSPARENT
+CATEGORIES:行程待办
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📌抢圣家堂登塔票
+TRIGGER:-PT15H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270119@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-SUMMARY:🌤戊戌·偏吉｜刑/机遇
+SUMMARY:🌤戊戌 偏吉｜落地·取土
 DESCRIPTION:2027-01-19 戊戌日（辛丑月）\n评级：偏吉（信号
- 分2）\n十神：戊=伤官；戌丑刑·燥土火库（利落地，防
- 文书摩擦）\n标签：刑/机遇\n提示：大吉/偏吉日宜主动
- （见贵人/谈合作/落地）；防守日忌借贷担保投资，护
- 心血管睡眠肾泌尿。
+ 分2）\n结构：戊=伤官；戌丑刑·燥土火库（利落地，防
+ 文书摩擦）\n标签：刑/机遇\n\n【今日主题】燥土火库·
+ 宜落地\n【宜】\n· 伤官透干：输出/表达/技艺变现\n· 
+ 实地考察、选址、动土取土\n· 把方案变成动作\n· 体力
+ 型执行工作\n【忌】戌丑刑：忌签合同/文书定稿，防口
+ 舌摩擦\n\n【今日议程】\n▶ 买齐其余门票与预约：戊戌
+ 日宜落地执行。米拉之家+桂尔公园时段票、卢浮宫时段
+ 票、凯旋门登顶预约、巴黎圣母院官方预约。避开1/20-1/
+ 21防守日。\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:wuke-agenda-20270119-0@lobster
+DTSTAMP:20261219T144916Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:📌买齐其余门票与预约
+DESCRIPTION:2027-01-19 戊戌日（偏吉）\n戊戌日宜落地执行。
+ 米拉之家+桂尔公园时段票、卢浮宫时段票、凯旋门登顶
+ 预约、巴黎圣母院官方预约。避开1/20-1/21防守日。\n\n当
+ 日主题：燥土火库·宜落地\n忌：戌丑刑：忌签合同/文
+ 书定稿，防口舌摩擦
+TRANSP:TRANSPARENT
+CATEGORIES:行程待办
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📌买齐其余门票与预约
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:wuke-fortune-20270120@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-SUMMARY:💧己亥·凶·防守｜天乙/机遇/水旺
+SUMMARY:💧己亥 凶·防守｜静守·护腰肾
 DESCRIPTION:2027-01-20 己亥日（辛丑月）\n评级：凶·防守（
- 信号分-3）\n十神：己=食神\n标签：天乙/机遇/水旺\n提
- 示：大吉/偏吉日宜主动（见贵人/谈合作/落地）；防守
- 日忌借贷担保投资，护心血管睡眠肾泌尿。
+ 信号分-3）\n结构：己=食神\n标签：天乙/机遇/水旺\n\n【
+ 今日主题】水旺·宜静\n【宜】\n· 己土湿土：节奏放慢
+ ，别硬撑\n· 室内静态工作、整理归档\n· 温和拉伸、早
+ 睡\n· 喝温水，护腰肾\n【忌】忌大额支出与担保、忌冷
+ 饮久坐、忌熬夜\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270121@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-SUMMARY:💧庚子·凶·防守｜天乙/机遇/水旺
+SUMMARY:💧庚子 凶·防守｜静守·早睡
 DESCRIPTION:2027-01-21 庚子日（辛丑月）\n评级：凶·防守（
- 信号分-3）\n十神：庚=正财\n标签：天乙/机遇/水旺\n提
- 示：大吉/偏吉日宜主动（见贵人/谈合作/落地）；防守
- 日忌借贷担保投资，护心血管睡眠肾泌尿。
+ 信号分-3）\n结构：庚=正财\n标签：天乙/机遇/水旺\n\n【
+ 今日主题】水旺·宜静\n【宜】\n· 财星透干：与钱相关
+ 的事优先\n· 室内静态工作、整理归档\n· 温和拉伸、早
+ 睡\n· 喝温水，护腰肾\n【忌】忌大额支出与担保、忌冷
+ 饮久坐、忌熬夜\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270122@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-SUMMARY:🌧辛丑·偏凶｜机遇
+SUMMARY:🌧辛丑 偏凶｜梳理·勿定论
 DESCRIPTION:2027-01-22 辛丑日（辛丑月）\n评级：偏凶（信号
- 分-2）\n十神：辛=偏财\n标签：机遇\n提示：大吉/偏吉日
- 宜主动（见贵人/谈合作/落地）；防守日忌借贷担保投
- 资，护心血管睡眠肾泌尿。
+ 分-2）\n结构：辛=偏财\n标签：机遇\n\n【今日主题】夫
+ 妻宫伏吟·宜梳理\n【宜】\n· 财星透干：与钱相关的事
+ 优先\n· 把感情/钱的想法写下来梳理\n· 沟通规划，不
+ 做定论\n· 独处安静，减少反复内耗\n【忌】忌摊牌逼表
+ 态、忌定重大结论（丑月尤甚）\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270123@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:🌤壬寅·偏吉｜贵人
+SUMMARY:🌤壬寅 偏吉｜见贵人·谈事
 DESCRIPTION:2027-01-23 壬寅日（辛丑月）\n评级：偏吉（信号
- 分1）\n十神：壬=正官；寅亥合木·化杀为印（贵人解围
- ）\n标签：贵人\n提示：大吉/偏吉日宜主动（见贵人/谈
- 合作/落地）；防守日忌借贷担保投资，护心血管睡眠肾
- 泌尿。
+ 分1）\n结构：壬=正官；寅亥合木·化杀为印（贵人解围
+ ）\n标签：贵人\n\n【今日主题】贵人解围·宜见人\n【宜
+ 】\n· 官杀透干：压力管控，别接新担子\n· 见贵人、请
+ 教前辈、谈合作\n· 谈价钱、定服务\n· 启动需要他人帮
+ 忙的事\n【忌】忌独自硬扛、忌闭门造车\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270124@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-SUMMARY:⚪癸卯·平｜贵人/杀印相生
+SUMMARY:⚪癸卯 平｜学习·防口舌
 DESCRIPTION:2027-01-24 癸卯日（辛丑月）\n评级：平（信号分
- 0）\n十神：癸=七杀；癸杀被印化（压力转贵人，可用）
- \n标签：贵人/杀印相生\n提示：大吉/偏吉日宜主动（见
- 贵人/谈合作/落地）；防守日忌借贷担保投资，护心血
- 管睡眠肾泌尿。
+ 0）\n结构：癸=七杀；癸杀被印化（压力转贵人，可用）
+ \n标签：贵人/杀印相生\n\n【今日主题】印星贵人·宜学\
+ n【宜】\n· 官杀透干：压力管控，别接新担子\n· 学习
+ 、看课、写材料\n· 请教长辈/老师\n· 温和有氧\n【忌】
+ 卯子刑：忌争执、忌情绪对话\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270125@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
-SUMMARY:⚪甲辰·平｜贵人
+SUMMARY:⚪甲辰 平｜收尾·做减法
 DESCRIPTION:2027-01-25 甲辰日（辛丑月）\n评级：平（信号分
- 0）\n十神：甲=正印\n标签：贵人\n提示：大吉/偏吉日宜
- 主动（见贵人/谈合作/落地）；防守日忌借贷担保投资
- ，护心血管睡眠肾泌尿。
+ 0）\n结构：甲=正印\n标签：贵人\n\n【今日主题】湿土水
+ 旺·宜收\n【宜】\n· 印星透干：学习/考试/文书最有力\n
+ · 收尾、归档、做减法\n· 轻活动，别加练\n· 早睡\n【
+ 忌】辰辰刑：忌反复纠缠同一件事、忌大额决策\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270126@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
-SUMMARY:🔥乙巳·大吉｜冲/贵人
+SUMMARY:🔥乙巳 大吉｜谈合作
 DESCRIPTION:2027-01-26 乙巳日（辛丑月）\n评级：大吉（信号
- 分3）\n十神：乙=偏印；巳亥冲·帝旺根（动中帮身）\n
- 标签：冲/贵人\n提示：大吉/偏吉日宜主动（见贵人/谈
- 合作/落地）；防守日忌借贷担保投资，护心血管睡眠肾
- 泌尿。
+ 分3）\n结构：乙=偏印；巳亥冲·帝旺根（动中帮身）\n
+ 标签：冲/贵人\n\n【今日主题】财局引动·宜谈合作\n【
+ 宜】\n· 印星透干：学习/考试/文书最有力\n· 谈合作（
+ 尤其属蛇、属鸡的人）\n· 供应商/加盟条件沟通\n· 帝
+ 旺帮身，宜主动出击\n【忌】巳亥冲：忌远行奔波、忌
+ 与人硬碰\n\n【今日议程】\n▶ 开店合作谈判：乙巳日：
+ 偏印护身+巳火帝旺+巳酉丑半合财局。宜宾合生广场茶
+ 芭蕾加盟店：选品、供应商、加盟条件。找属蛇/属鸡的
+ 人谈更合财局。\n
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wuke-agenda-20270126-0@lobster
+DTSTAMP:20261219T144916Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:📌开店合作谈判
+DESCRIPTION:2027-01-26 乙巳日（大吉）\n乙巳日：偏印护身+
+ 巳火帝旺+巳酉丑半合财局。宜宾合生广场茶芭蕾加盟店
+ ：选品、供应商、加盟条件。找属蛇/属鸡的人谈更合财
+ 局。\n\n当日主题：财局引动·宜谈合作\n忌：巳亥冲：
+ 忌远行奔波、忌与人硬碰
+TRANSP:TRANSPARENT
+CATEGORIES:行程待办
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📌开店合作谈判
+TRIGGER:-PT15H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270127@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
-SUMMARY:🔥丙午·大吉｜冲动/贵人
+SUMMARY:🔥丙午 大吉｜硬任务/挑战
 DESCRIPTION:2027-01-27 丙午日（辛丑月）\n评级：大吉（信号
- 分4）\n十神：丙=劫财；子午冲·禄根逢冲（变动/桃花，
- 动中得机）\n标签：冲动/贵人\n提示：大吉/偏吉日宜主
- 动（见贵人/谈合作/落地）；防守日忌借贷担保投资，
- 护心血管睡眠肾泌尿。
+ 分4）\n结构：丙=劫财；子午冲·禄根逢冲（变动/桃花，
+ 动中得机）\n标签：冲动/贵人\n\n【今日主题】冲开七杀
+ ·硬任务窗口\n【宜】\n· 比劫帮身：自己出面、主动争
+ 取\n· 需要一鼓作气的硬任务（12/10 同结构）\n· 体能挑
+ 战/长距离训练\n· 深度工作，趁没人打扰\n【忌】忌当
+ 晚熬夜复盘——白天用掉，晚上早睡\n\n【今日议程】\n
+ ▶ 硬任务/体能挑战窗口：丙午4分，全月最高。丙火帮
+ 身+午禄+子午冲，12/10戊午的升级版（那天是泄身输出，
+ 这天是帮身输出）。长距离挑战或一次啃完最难的工作
+ 。\n
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wuke-agenda-20270127-0@lobster
+DTSTAMP:20261219T144916Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:📌硬任务/体能挑战窗口
+DESCRIPTION:2027-01-27 丙午日（大吉）\n丙午4分，全月最高
+ 。丙火帮身+午禄+子午冲，12/10戊午的升级版（那天是泄
+ 身输出，这天是帮身输出）。长距离挑战或一次啃完最
+ 难的工作。\n\n当日主题：冲开七杀·硬任务窗口\n忌：
+ 忌当晚熬夜复盘——白天用掉，晚上早睡
+TRANSP:TRANSPARENT
+CATEGORIES:行程待办
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📌硬任务/体能挑战窗口
+TRIGGER:-PT15H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270128@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-SUMMARY:🔥丁未·大吉｜开财库/贵人/机遇
+SUMMARY:🔥丁未 大吉｜动钱/定投
 DESCRIPTION:2027-01-28 丁未日（辛丑月）\n评级：大吉（信号
- 分3）\n十神：丁=比肩；丑未冲·开财库（钱财/资产大进
- 大出）\n标签：开财库/贵人/机遇\n提示：大吉/偏吉日宜
- 主动（见贵人/谈合作/落地）；防守日忌借贷担保投资
- ，护心血管睡眠肾泌尿。
+ 分3）\n结构：丁=比肩；丑未冲·开财库（钱财/资产大进
+ 大出）\n标签：开财库/贵人/机遇\n\n【今日主题】冲开
+ 财库·宜动钱\n【宜】\n· 比劫帮身：自己出面、主动争
+ 取\n· 资金落定、定投加仓、大额支出\n· 开店预算与投
+ 入决策\n· 资产/账目梳理\n【忌】忌把钱借出去、忌情
+ 绪化消费\n\n【今日议程】\n▶ 开店资金落定/定投加仓
+ ：丁未日：比肩帮身+未燥土+丑未冲开财库。1月唯一「
+ 帮身有力+财库真开」的日子。主动把冲应在投资上，避
+ 免被动破财。也是取土备选日。\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:wuke-agenda-20270128-0@lobster
+DTSTAMP:20261219T144916Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:📌开店资金落定/定投加仓
+DESCRIPTION:2027-01-28 丁未日（大吉）\n丁未日：比肩帮身+
+ 未燥土+丑未冲开财库。1月唯一「帮身有力+财库真开」
+ 的日子。主动把冲应在投资上，避免被动破财。也是取
+ 土备选日。\n\n当日主题：冲开财库·宜动钱\n忌：忌把
+ 钱借出去、忌情绪化消费
+TRANSP:TRANSPARENT
+CATEGORIES:行程待办
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📌开店资金落定/定投加仓
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:wuke-fortune-20270129@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
-SUMMARY:💧戊申·凶·防守｜防守/天乙/机遇
+SUMMARY:💧戊申 凶·防守｜静守·忌投资
 DESCRIPTION:2027-01-29 戊申日（辛丑月）\n评级：凶·防守（
- 信号分-3）\n十神：戊=伤官；申子辰三合水局成·七杀会
+ 信号分-3）\n结构：戊=伤官；申子辰三合水局成·七杀会
  局攻身（重防守，忌借贷担保投资）\n标签：防守/天乙/
- 机遇\n提示：大吉/偏吉日宜主动（见贵人/谈合作/落地
- ）；防守日忌借贷担保投资，护心血管睡眠肾泌尿。
+ 机遇\n\n【今日主题】防守·水局攻身\n【宜】\n· 伤官透
+ 干：输出/表达/技艺变现\n· 休息、复盘、整理资料\n· 
+ 轻量活动/散步\n· 早睡，护心血管与肾泌尿\n【忌】忌
+ 借贷担保投资签约、忌摊牌、忌熬夜生冷\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270130@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:🌧己酉·偏凶｜天乙/机遇
+SUMMARY:🌧己酉 偏凶｜办证·谈钱
 DESCRIPTION:2027-01-30 己酉日（辛丑月）\n评级：偏凶（信号
- 分-2）\n十神：己=食神\n标签：天乙/机遇\n提示：大吉/
- 偏吉日宜主动（见贵人/谈合作/落地）；防守日忌借贷
- 担保投资，护心血管睡眠肾泌尿。
+ 分-2）\n结构：己=食神\n标签：天乙/机遇\n\n【今日主题
+ 】财局+天乙·宜文书\n【宜】\n· 己土湿土：节奏放慢，
+ 别硬撑\n· 办证件/签证/文书类事项\n· 谈钱、对账、下
+ 单\n· 找属鸡的人聊合作\n【忌】忌贪多铺摊子（财旺易
+ 坏印）\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270131@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:⚪庚戌·平｜刑/机遇
+SUMMARY:⚪庚戌 平｜落地·取土
 DESCRIPTION:2027-01-31 庚戌日（辛丑月）\n评级：平（信号分
- 0）\n十神：庚=正财；戌丑刑·燥土火库（利落地，防文
- 书摩擦）\n标签：刑/机遇\n提示：大吉/偏吉日宜主动（
- 见贵人/谈合作/落地）；防守日忌借贷担保投资，护心
- 血管睡眠肾泌尿。
+ 0）\n结构：庚=正财；戌丑刑·燥土火库（利落地，防文
+ 书摩擦）\n标签：刑/机遇\n\n【今日主题】燥土火库·宜
+ 落地\n【宜】\n· 财星透干：与钱相关的事优先\n· 实地
+ 考察、选址、动土取土\n· 把方案变成动作\n· 体力型执
+ 行工作\n【忌】戌丑刑：忌签合同/文书定稿，防口舌摩
+ 擦\n\n【今日议程】\n▶ ★行前总核对 + 21:30到天府T1：
+ 庚戌日戌丑刑+辰戌冲，主文书证件差错。下午不安排新
+ 事，专门核对：护照签证页、机票PNR UBDNV7、行李每人23k
+ g、猫寄养交接、家里断电断水。2/1 00:45 TK227起飞。\n
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wuke-agenda-20270131-0@lobster
+DTSTAMP:20261219T144916Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:📌★行前总核对 + 21:30到天府T1
+DESCRIPTION:2027-01-31 庚戌日（平）\n庚戌日戌丑刑+辰戌冲
+ ，主文书证件差错。下午不安排新事，专门核对：护照
+ 签证页、机票PNR UBDNV7、行李每人23kg、猫寄养交接、家
+ 里断电断水。2/1 00:45 TK227起飞。\n\n当日主题：燥土火库
+ ·宜落地\n忌：戌丑刑：忌签合同/文书定稿，防口舌摩
+ 擦
+TRANSP:TRANSPARENT
+CATEGORIES:行程待办
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📌★行前总核对 + 21:30到天府T1
+TRIGGER:PT8H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270201@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
-SUMMARY:💧辛亥·凶·防守｜天乙/机遇/水旺
+SUMMARY:💧辛亥 凶·防守｜静守·护腰肾
 DESCRIPTION:2027-02-01 辛亥日（辛丑月）\n评级：凶·防守（
- 信号分-3）\n十神：辛=偏财\n标签：天乙/机遇/水旺\n提
- 示：大吉/偏吉日宜主动（见贵人/谈合作/落地）；防守
- 日忌借贷担保投资，护心血管睡眠肾泌尿。
+ 信号分-3）\n结构：辛=偏财\n标签：天乙/机遇/水旺\n\n【
+ 今日主题】水旺·宜静\n【宜】\n· 财星透干：与钱相关
+ 的事优先\n· 室内静态工作、整理归档\n· 温和拉伸、早
+ 睡\n· 喝温水，护腰肾\n【忌】忌大额支出与担保、忌冷
+ 饮久坐、忌熬夜\n\n【今日议程】\n▶ 出发：00:45 TK227 成
+ 都天府T1→IST：辛巳日巳亥冲，主远行奔波，正是应象
+ 。到IST后参加Touristanbul需已办好的土耳其电子签。\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:wuke-agenda-20270201-0@lobster
+DTSTAMP:20261219T144916Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:📌出发：00:45 TK227 成都天府T1→IST
+DESCRIPTION:2027-02-01 辛亥日（凶·防守）\n辛巳日巳亥冲，
+ 主远行奔波，正是应象。到IST后参加Touristanbul需已办好
+ 的土耳其电子签。\n\n当日主题：水旺·宜静\n忌：忌大
+ 额支出与担保、忌冷饮久坐、忌熬夜
+TRANSP:TRANSPARENT
+CATEGORIES:行程待办
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📌出发：00:45 TK227 成都天府T1→IST
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:wuke-fortune-20270202@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
-SUMMARY:💧壬子·凶·防守｜天乙/水旺
+SUMMARY:💧壬子 凶·防守｜静守·早睡
 DESCRIPTION:2027-02-02 壬子日（辛丑月）\n评级：凶·防守（
- 信号分-3）\n十神：壬=正官\n标签：天乙/水旺\n提示：大
- 吉/偏吉日宜主动（见贵人/谈合作/落地）；防守日忌借
- 贷担保投资，护心血管睡眠肾泌尿。
+ 信号分-3）\n结构：壬=正官\n标签：天乙/水旺\n\n【今日
+ 主题】水旺·宜静\n【宜】\n· 官杀透干：压力管控，别
+ 接新担子\n· 室内静态工作、整理归档\n· 温和拉伸、早
+ 睡\n· 喝温水，护腰肾\n【忌】忌大额支出与担保、忌冷
+ 饮久坐、忌熬夜\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270203@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
-SUMMARY:💧癸丑·凶·防守｜防守
+SUMMARY:💧癸丑 凶·防守｜梳理·勿定论
 DESCRIPTION:2027-02-03 癸丑日（辛丑月）\n评级：凶·防守（
- 信号分-4）\n十神：癸=七杀；癸水七杀攻身（重防守日
- ）\n标签：防守\n提示：大吉/偏吉日宜主动（见贵人/谈
- 合作/落地）；防守日忌借贷担保投资，护心血管睡眠肾
- 泌尿。
+ 信号分-4）\n结构：癸=七杀；癸水七杀攻身（重防守日
+ ）\n标签：防守\n\n【今日主题】夫妻宫伏吟·宜梳理\n【
+ 宜】\n· 官杀透干：压力管控，别接新担子\n· 把感情/
+ 钱的想法写下来梳理\n· 沟通规划，不做定论\n· 独处安
+ 静，减少反复内耗\n【忌】忌摊牌逼表态、忌定重大结
+ 论（丑月尤甚）\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270204@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
-SUMMARY:🔥甲寅·大吉｜贵人
+SUMMARY:🔥甲寅 大吉｜见贵人·谈事
 DESCRIPTION:2027-02-04 甲寅日（壬寅月）\n评级：大吉（信号
- 分3）\n十神：甲=正印；寅亥合木·化杀为印（贵人解围
- ）\n标签：贵人\n提示：大吉/偏吉日宜主动（见贵人/谈
- 合作/落地）；防守日忌借贷担保投资，护心血管睡眠肾
- 泌尿。
+ 分3）\n结构：甲=正印；寅亥合木·化杀为印（贵人解围
+ ）\n标签：贵人\n\n【今日主题】贵人解围·宜见人\n【宜
+ 】\n· 印星透干：学习/考试/文书最有力\n· 见贵人、请
+ 教前辈、谈合作\n· 谈价钱、定服务\n· 启动需要他人帮
+ 忙的事\n【忌】忌独自硬扛、忌闭门造车\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270205@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
-SUMMARY:🌤乙卯·偏吉｜贵人
+SUMMARY:🌤乙卯 偏吉｜学习·防口舌
 DESCRIPTION:2027-02-05 乙卯日（壬寅月）\n评级：偏吉（信号
- 分2）\n十神：乙=偏印\n标签：贵人\n提示：大吉/偏吉日
- 宜主动（见贵人/谈合作/落地）；防守日忌借贷担保投
- 资，护心血管睡眠肾泌尿。
+ 分2）\n结构：乙=偏印\n标签：贵人\n\n【今日主题】印星
+ 贵人·宜学\n【宜】\n· 印星透干：学习/考试/文书最有
+ 力\n· 学习、看课、写材料\n· 请教长辈/老师\n· 温和有
+ 氧\n【忌】卯子刑：忌争执、忌情绪对话\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270206@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:🌤丙辰·偏吉｜贵人
+SUMMARY:🌤丙辰 偏吉｜收尾·做减法
 DESCRIPTION:2027-02-06 丙辰日（壬寅月）\n评级：偏吉（信号
- 分1）\n十神：丙=劫财\n标签：贵人\n提示：大吉/偏吉日
- 宜主动（见贵人/谈合作/落地）；防守日忌借贷担保投
- 资，护心血管睡眠肾泌尿。
+ 分1）\n结构：丙=劫财\n标签：贵人\n\n【今日主题】湿土
+ 水旺·宜收\n【宜】\n· 比劫帮身：自己出面、主动争取\
+ n· 收尾、归档、做减法\n· 轻活动，别加练\n· 早睡\n【
+ 忌】辰辰刑：忌反复纠缠同一件事、忌大额决策\n\n【今
+ 日议程】\n▶ 春节（在巴塞罗那）：丁未年正月初一。2
+ /9-2/12住巴塞罗那。给家里长辈视频拜年，注意时差（西
+ 班牙比北京晚7小时）。\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:wuke-agenda-20270206-0@lobster
+DTSTAMP:20261219T144916Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:📌春节（在巴塞罗那）
+DESCRIPTION:2027-02-06 丙辰日（偏吉）\n丁未年正月初一。2/9
+ -2/12住巴塞罗那。给家里长辈视频拜年，注意时差（西
+ 班牙比北京晚7小时）。\n\n当日主题：湿土水旺·宜收\n
+ 忌：辰辰刑：忌反复纠缠同一件事、忌大额决策
+TRANSP:TRANSPARENT
+CATEGORIES:行程待办
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📌春节（在巴塞罗那）
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:wuke-fortune-20270207@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
-SUMMARY:🔥丁巳·大吉｜冲/贵人
+SUMMARY:🔥丁巳 大吉｜谈合作
 DESCRIPTION:2027-02-07 丁巳日（壬寅月）\n评级：大吉（信号
- 分4）\n十神：丁=比肩；巳亥冲·帝旺根（动中帮身）\n
- 标签：冲/贵人\n提示：大吉/偏吉日宜主动（见贵人/谈
- 合作/落地）；防守日忌借贷担保投资，护心血管睡眠肾
- 泌尿。
+ 分4）\n结构：丁=比肩；巳亥冲·帝旺根（动中帮身）\n
+ 标签：冲/贵人\n\n【今日主题】财局引动·宜谈合作\n【
+ 宜】\n· 比劫帮身：自己出面、主动争取\n· 谈合作（尤
+ 其属蛇、属鸡的人）\n· 供应商/加盟条件沟通\n· 帝旺
+ 帮身，宜主动出击\n【忌】巳亥冲：忌远行奔波、忌与
+ 人硬碰\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270208@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
-SUMMARY:🔥戊午·大吉｜冲动/机遇
+SUMMARY:🔥戊午 大吉｜硬任务/挑战
 DESCRIPTION:2027-02-08 戊午日（壬寅月）\n评级：大吉（信号
- 分3）\n十神：戊=伤官；子午冲·禄根逢冲（变动/桃花，
- 动中得机）\n标签：冲动/机遇\n提示：大吉/偏吉日宜主
- 动（见贵人/谈合作/落地）；防守日忌借贷担保投资，
- 护心血管睡眠肾泌尿。
+ 分3）\n结构：戊=伤官；子午冲·禄根逢冲（变动/桃花，
+ 动中得机）\n标签：冲动/机遇\n\n【今日主题】冲开七杀
+ ·硬任务窗口\n【宜】\n· 伤官透干：输出/表达/技艺变
+ 现\n· 需要一鼓作气的硬任务（12/10 同结构）\n· 体能挑
+ 战/长距离训练\n· 深度工作，趁没人打扰\n【忌】忌当
+ 晚熬夜复盘——白天用掉，晚上早睡\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270209@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
-SUMMARY:⚪己未·平｜开财库/机遇
+SUMMARY:⚪己未 平｜动钱/定投
 DESCRIPTION:2027-02-09 己未日（壬寅月）\n评级：平（信号分
- 0）\n十神：己=食神；丑未冲·开财库（钱财/资产大进大
- 出）\n标签：开财库/机遇\n提示：大吉/偏吉日宜主动（
- 见贵人/谈合作/落地）；防守日忌借贷担保投资，护心
- 血管睡眠肾泌尿。
+ 0）\n结构：己=食神；丑未冲·开财库（钱财/资产大进大
+ 出）\n标签：开财库/机遇\n\n【今日主题】冲开财库·宜
+ 动钱\n【宜】\n· 己土湿土：节奏放慢，别硬撑\n· 资金
+ 落定、定投加仓、大额支出\n· 开店预算与投入决策\n· 
+ 资产/账目梳理\n【忌】忌把钱借出去、忌情绪化消费\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270210@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:💧庚申·凶·防守｜防守/天乙/机遇
+SUMMARY:💧庚申 凶·防守｜静守·忌投资
 DESCRIPTION:2027-02-10 庚申日（壬寅月）\n评级：凶·防守（
- 信号分-5）\n十神：庚=正财；申子辰三合水局成·七杀会
+ 信号分-5）\n结构：庚=正财；申子辰三合水局成·七杀会
  局攻身（重防守，忌借贷担保投资）\n标签：防守/天乙/
- 机遇\n提示：大吉/偏吉日宜主动（见贵人/谈合作/落地
- ）；防守日忌借贷担保投资，护心血管睡眠肾泌尿。
+ 机遇\n\n【今日主题】防守·水局攻身\n【宜】\n· 财星透
+ 干：与钱相关的事优先\n· 休息、复盘、整理资料\n· 轻
+ 量活动/散步\n· 早睡，护心血管与肾泌尿\n【忌】忌借
+ 贷担保投资签约、忌摊牌、忌熬夜生冷\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270211@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
-SUMMARY:🌧辛酉·偏凶｜天乙/机遇
+SUMMARY:🌧辛酉 偏凶｜办证·谈钱
 DESCRIPTION:2027-02-11 辛酉日（壬寅月）\n评级：偏凶（信号
- 分-2）\n十神：辛=偏财\n标签：天乙/机遇\n提示：大吉/
- 偏吉日宜主动（见贵人/谈合作/落地）；防守日忌借贷
- 担保投资，护心血管睡眠肾泌尿。
+ 分-2）\n结构：辛=偏财\n标签：天乙/机遇\n\n【今日主题
+ 】财局+天乙·宜文书\n【宜】\n· 财星透干：与钱相关的
+ 事优先\n· 办证件/签证/文书类事项\n· 谈钱、对账、下
+ 单\n· 找属鸡的人聊合作\n【忌】忌贪多铺摊子（财旺易
+ 坏印）\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270212@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
-SUMMARY:⚪壬戌·平｜刑/机遇
+SUMMARY:⚪壬戌 平｜落地·取土
 DESCRIPTION:2027-02-12 壬戌日（壬寅月）\n评级：平（信号分
- 0）\n十神：壬=正官；戌丑刑·燥土火库（利落地，防文
- 书摩擦）\n标签：刑/机遇\n提示：大吉/偏吉日宜主动（
- 见贵人/谈合作/落地）；防守日忌借贷担保投资，护心
- 血管睡眠肾泌尿。
+ 0）\n结构：壬=正官；戌丑刑·燥土火库（利落地，防文
+ 书摩擦）\n标签：刑/机遇\n\n【今日主题】燥土火库·宜
+ 落地\n【宜】\n· 官杀透干：压力管控，别接新担子\n· 
+ 实地考察、选址、动土取土\n· 把方案变成动作\n· 体力
+ 型执行工作\n【忌】戌丑刑：忌签合同/文书定稿，防口
+ 舌摩擦\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270213@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-SUMMARY:💧癸亥·凶·防守｜防守/天乙
+SUMMARY:💧癸亥 凶·防守｜静守·护腰肾
 DESCRIPTION:2027-02-13 癸亥日（壬寅月）\n评级：凶·防守（
- 信号分-5）\n十神：癸=七杀；癸水七杀攻身（重防守日
- ）\n标签：防守/天乙\n提示：大吉/偏吉日宜主动（见贵
- 人/谈合作/落地）；防守日忌借贷担保投资，护心血管
- 睡眠肾泌尿。
+ 信号分-5）\n结构：癸=七杀；癸水七杀攻身（重防守日
+ ）\n标签：防守/天乙\n\n【今日主题】水旺·宜静\n【宜
+ 】\n· 官杀透干：压力管控，别接新担子\n· 室内静态工
+ 作、整理归档\n· 温和拉伸、早睡\n· 喝温水，护腰肾\n
+ 【忌】忌大额支出与担保、忌冷饮久坐、忌熬夜\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270214@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:🌧甲子·偏凶｜天乙/贵人/水旺
+SUMMARY:🌧甲子 偏凶｜静守·早睡
 DESCRIPTION:2027-02-14 甲子日（壬寅月）\n评级：偏凶（信号
- 分-1）\n十神：甲=正印\n标签：天乙/贵人/水旺\n提示：
- 大吉/偏吉日宜主动（见贵人/谈合作/落地）；防守日忌
- 借贷担保投资，护心血管睡眠肾泌尿。
+ 分-1）\n结构：甲=正印\n标签：天乙/贵人/水旺\n\n【今日
+ 主题】水旺·宜静\n【宜】\n· 印星透干：学习/考试/文
+ 书最有力\n· 室内静态工作、整理归档\n· 温和拉伸、早
+ 睡\n· 喝温水，护腰肾\n【忌】忌大额支出与担保、忌冷
+ 饮久坐、忌熬夜\n\n【今日议程】\n▶ 回程：15:40 抵成都
+ ：2/13 BCN→IST→2/14回成都。IST二月可能暴雪，留足中转
+ 缓冲。\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:wuke-agenda-20270214-0@lobster
+DTSTAMP:20261219T144916Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:📌回程：15:40 抵成都
+DESCRIPTION:2027-02-14 甲子日（偏凶）\n2/13 BCN→IST→2/14回成
+ 都。IST二月可能暴雪，留足中转缓冲。\n\n当日主题：水
+ 旺·宜静\n忌：忌大额支出与担保、忌冷饮久坐、忌熬夜
+TRANSP:TRANSPARENT
+CATEGORIES:行程待办
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📌回程：15:40 抵成都
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:wuke-fortune-20270215@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
-SUMMARY:⚪乙丑·平｜贵人
+SUMMARY:⚪乙丑 平｜梳理·勿定论
 DESCRIPTION:2027-02-15 乙丑日（壬寅月）\n评级：平（信号分
- 0）\n十神：乙=偏印\n标签：贵人\n提示：大吉/偏吉日宜
- 主动（见贵人/谈合作/落地）；防守日忌借贷担保投资
- ，护心血管睡眠肾泌尿。
+ 0）\n结构：乙=偏印\n标签：贵人\n\n【今日主题】夫妻宫
+ 伏吟·宜梳理\n【宜】\n· 印星透干：学习/考试/文书最
+ 有力\n· 把感情/钱的想法写下来梳理\n· 沟通规划，不
+ 做定论\n· 独处安静，减少反复内耗\n【忌】忌摊牌逼表
+ 态、忌定重大结论（丑月尤甚）\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270216@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
-SUMMARY:🔥丙寅·大吉｜贵人
+SUMMARY:🔥丙寅 大吉｜见贵人·谈事
 DESCRIPTION:2027-02-16 丙寅日（壬寅月）\n评级：大吉（信号
- 分4）\n十神：丙=劫财；寅亥合木·化杀为印（贵人解围
- ）\n标签：贵人\n提示：大吉/偏吉日宜主动（见贵人/谈
- 合作/落地）；防守日忌借贷担保投资，护心血管睡眠肾
- 泌尿。
+ 分4）\n结构：丙=劫财；寅亥合木·化杀为印（贵人解围
+ ）\n标签：贵人\n\n【今日主题】贵人解围·宜见人\n【宜
+ 】\n· 比劫帮身：自己出面、主动争取\n· 见贵人、请教
+ 前辈、谈合作\n· 谈价钱、定服务\n· 启动需要他人帮忙
+ 的事\n【忌】忌独自硬扛、忌闭门造车\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270217@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
-SUMMARY:🔥丁卯·大吉｜贵人
+SUMMARY:🔥丁卯 大吉｜学习·防口舌
 DESCRIPTION:2027-02-17 丁卯日（壬寅月）\n评级：大吉（信号
- 分3）\n十神：丁=比肩\n标签：贵人\n提示：大吉/偏吉日
- 宜主动（见贵人/谈合作/落地）；防守日忌借贷担保投
- 资，护心血管睡眠肾泌尿。
+ 分3）\n结构：丁=比肩\n标签：贵人\n\n【今日主题】印星
+ 贵人·宜学\n【宜】\n· 比劫帮身：自己出面、主动争取\
+ n· 学习、看课、写材料\n· 请教长辈/老师\n· 温和有氧\
+ n【忌】卯子刑：忌争执、忌情绪对话\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270218@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
-SUMMARY:⚪戊辰·平｜机遇
+SUMMARY:⚪戊辰 平｜收尾·做减法
 DESCRIPTION:2027-02-18 戊辰日（壬寅月）\n评级：平（信号分
- 0）\n十神：戊=伤官\n标签：机遇\n提示：大吉/偏吉日宜
- 主动（见贵人/谈合作/落地）；防守日忌借贷担保投资
- ，护心血管睡眠肾泌尿。
+ 0）\n结构：戊=伤官\n标签：机遇\n\n【今日主题】湿土水
+ 旺·宜收\n【宜】\n· 伤官透干：输出/表达/技艺变现\n· 
+ 收尾、归档、做减法\n· 轻活动，别加练\n· 早睡\n【忌
+ 】辰辰刑：忌反复纠缠同一件事、忌大额决策\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270219@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
-SUMMARY:🌤己巳·偏吉｜冲/机遇
+SUMMARY:🌤己巳 偏吉｜谈合作
 DESCRIPTION:2027-02-19 己巳日（壬寅月）\n评级：偏吉（信号
- 分1）\n十神：己=食神；巳亥冲·帝旺根（动中帮身）\n
- 标签：冲/机遇\n提示：大吉/偏吉日宜主动（见贵人/谈
- 合作/落地）；防守日忌借贷担保投资，护心血管睡眠肾
- 泌尿。
+ 分1）\n结构：己=食神；巳亥冲·帝旺根（动中帮身）\n
+ 标签：冲/机遇\n\n【今日主题】财局引动·宜谈合作\n【
+ 宜】\n· 己土湿土：节奏放慢，别硬撑\n· 谈合作（尤其
+ 属蛇、属鸡的人）\n· 供应商/加盟条件沟通\n· 帝旺帮
+ 身，宜主动出击\n【忌】巳亥冲：忌远行奔波、忌与人
+ 硬碰\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270220@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:🌤庚午·偏吉｜冲动/机遇
+SUMMARY:🌤庚午 偏吉｜硬任务/挑战
 DESCRIPTION:2027-02-20 庚午日（壬寅月）\n评级：偏吉（信号
- 分1）\n十神：庚=正财；子午冲·禄根逢冲（变动/桃花，
- 动中得机）\n标签：冲动/机遇\n提示：大吉/偏吉日宜主
- 动（见贵人/谈合作/落地）；防守日忌借贷担保投资，
- 护心血管睡眠肾泌尿。
+ 分1）\n结构：庚=正财；子午冲·禄根逢冲（变动/桃花，
+ 动中得机）\n标签：冲动/机遇\n\n【今日主题】冲开七杀
+ ·硬任务窗口\n【宜】\n· 财星透干：与钱相关的事优先\
+ n· 需要一鼓作气的硬任务（12/10 同结构）\n· 体能挑战/
+ 长距离训练\n· 深度工作，趁没人打扰\n【忌】忌当晚熬
+ 夜复盘——白天用掉，晚上早睡\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270221@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
-SUMMARY:⚪辛未·平｜开财库/机遇
+SUMMARY:⚪辛未 平｜动钱/定投
 DESCRIPTION:2027-02-21 辛未日（壬寅月）\n评级：平（信号分
- 0）\n十神：辛=偏财；丑未冲·开财库（钱财/资产大进大
- 出）\n标签：开财库/机遇\n提示：大吉/偏吉日宜主动（
- 见贵人/谈合作/落地）；防守日忌借贷担保投资，护心
- 血管睡眠肾泌尿。
+ 0）\n结构：辛=偏财；丑未冲·开财库（钱财/资产大进大
+ 出）\n标签：开财库/机遇\n\n【今日主题】冲开财库·宜
+ 动钱\n【宜】\n· 财星透干：与钱相关的事优先\n· 资金
+ 落定、定投加仓、大额支出\n· 开店预算与投入决策\n· 
+ 资产/账目梳理\n【忌】忌把钱借出去、忌情绪化消费\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270222@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
-SUMMARY:💧壬申·凶·防守｜防守/天乙
+SUMMARY:💧壬申 凶·防守｜静守·忌投资
 DESCRIPTION:2027-02-22 壬申日（壬寅月）\n评级：凶·防守（
- 信号分-5）\n十神：壬=正官；申子辰三合水局成·七杀会
+ 信号分-5）\n结构：壬=正官；申子辰三合水局成·七杀会
  局攻身（重防守，忌借贷担保投资）\n标签：防守/天乙\
- n提示：大吉/偏吉日宜主动（见贵人/谈合作/落地）；防
- 守日忌借贷担保投资，护心血管睡眠肾泌尿。
+ n\n【今日主题】防守·水局攻身\n【宜】\n· 官杀透干：
+ 压力管控，别接新担子\n· 休息、复盘、整理资料\n· 轻
+ 量活动/散步\n· 早睡，护心血管与肾泌尿\n【忌】忌借
+ 贷担保投资签约、忌摊牌、忌熬夜生冷\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270223@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
-SUMMARY:💧癸酉·凶·防守｜防守/天乙
+SUMMARY:💧癸酉 凶·防守｜办证·谈钱
 DESCRIPTION:2027-02-23 癸酉日（壬寅月）\n评级：凶·防守（
- 信号分-4）\n十神：癸=七杀；癸水七杀攻身（重防守日
- ）\n标签：防守/天乙\n提示：大吉/偏吉日宜主动（见贵
- 人/谈合作/落地）；防守日忌借贷担保投资，护心血管
- 睡眠肾泌尿。
+ 信号分-4）\n结构：癸=七杀；癸水七杀攻身（重防守日
+ ）\n标签：防守/天乙\n\n【今日主题】财局+天乙·宜文书
+ \n【宜】\n· 官杀透干：压力管控，别接新担子\n· 办证
+ 件/签证/文书类事项\n· 谈钱、对账、下单\n· 找属鸡的
+ 人聊合作\n【忌】忌贪多铺摊子（财旺易坏印）\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270224@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-SUMMARY:🌤甲戌·偏吉｜刑/贵人/机遇
+SUMMARY:🌤甲戌 偏吉｜落地·取土
 DESCRIPTION:2027-02-24 甲戌日（壬寅月）\n评级：偏吉（信号
- 分2）\n十神：甲=正印；戌丑刑·燥土火库（利落地，防
- 文书摩擦）\n标签：刑/贵人/机遇\n提示：大吉/偏吉日宜
- 主动（见贵人/谈合作/落地）；防守日忌借贷担保投资
- ，护心血管睡眠肾泌尿。
+ 分2）\n结构：甲=正印；戌丑刑·燥土火库（利落地，防
+ 文书摩擦）\n标签：刑/贵人/机遇\n\n【今日主题】燥土
+ 火库·宜落地\n【宜】\n· 印星透干：学习/考试/文书最
+ 有力\n· 实地考察、选址、动土取土\n· 把方案变成动作
+ \n· 体力型执行工作\n【忌】戌丑刑：忌签合同/文书定
+ 稿，防口舌摩擦\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270225@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
-SUMMARY:🌧乙亥·偏凶｜天乙/贵人/水旺
+SUMMARY:🌧乙亥 偏凶｜静守·护腰肾
 DESCRIPTION:2027-02-25 乙亥日（壬寅月）\n评级：偏凶（信号
- 分-1）\n十神：乙=偏印\n标签：天乙/贵人/水旺\n提示：
- 大吉/偏吉日宜主动（见贵人/谈合作/落地）；防守日忌
- 借贷担保投资，护心血管睡眠肾泌尿。
+ 分-1）\n结构：乙=偏印\n标签：天乙/贵人/水旺\n\n【今日
+ 主题】水旺·宜静\n【宜】\n· 印星透干：学习/考试/文
+ 书最有力\n· 室内静态工作、整理归档\n· 温和拉伸、早
+ 睡\n· 喝温水，护腰肾\n【忌】忌大额支出与担保、忌冷
+ 饮久坐、忌熬夜\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270226@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
-SUMMARY:⚪丙子·平｜天乙/贵人/水旺
+SUMMARY:⚪丙子 平｜静守·早睡
 DESCRIPTION:2027-02-26 丙子日（壬寅月）\n评级：平（信号分
- 0）\n十神：丙=劫财\n标签：天乙/贵人/水旺\n提示：大吉
- /偏吉日宜主动（见贵人/谈合作/落地）；防守日忌借贷
- 担保投资，护心血管睡眠肾泌尿。
+ 0）\n结构：丙=劫财\n标签：天乙/贵人/水旺\n\n【今日主
+ 题】水旺·宜静\n【宜】\n· 比劫帮身：自己出面、主动
+ 争取\n· 室内静态工作、整理归档\n· 温和拉伸、早睡\n
+ · 喝温水，护腰肾\n【忌】忌大额支出与担保、忌冷饮
+ 久坐、忌熬夜\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270227@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
-SUMMARY:🌤丁丑·偏吉｜贵人
+SUMMARY:🌤丁丑 偏吉｜梳理·勿定论
 DESCRIPTION:2027-02-27 丁丑日（壬寅月）\n评级：偏吉（信号
- 分1）\n十神：丁=比肩\n标签：贵人\n提示：大吉/偏吉日
- 宜主动（见贵人/谈合作/落地）；防守日忌借贷担保投
- 资，护心血管睡眠肾泌尿。
+ 分1）\n结构：丁=比肩\n标签：贵人\n\n【今日主题】夫妻
+ 宫伏吟·宜梳理\n【宜】\n· 比劫帮身：自己出面、主动
+ 争取\n· 把感情/钱的想法写下来梳理\n· 沟通规划，不
+ 做定论\n· 独处安静，减少反复内耗\n【忌】忌摊牌逼表
+ 态、忌定重大结论（丑月尤甚）\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270228@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
-SUMMARY:🔥戊寅·大吉｜贵人/机遇
+SUMMARY:🔥戊寅 大吉｜见贵人·谈事
 DESCRIPTION:2027-02-28 戊寅日（壬寅月）\n评级：大吉（信号
- 分3）\n十神：戊=伤官；寅亥合木·化杀为印（贵人解围
- ）\n标签：贵人/机遇\n提示：大吉/偏吉日宜主动（见贵
- 人/谈合作/落地）；防守日忌借贷担保投资，护心血管
- 睡眠肾泌尿。
+ 分3）\n结构：戊=伤官；寅亥合木·化杀为印（贵人解围
+ ）\n标签：贵人/机遇\n\n【今日主题】贵人解围·宜见人\
+ n【宜】\n· 伤官透干：输出/表达/技艺变现\n· 见贵人、
+ 请教前辈、谈合作\n· 谈价钱、定服务\n· 启动需要他人
+ 帮忙的事\n【忌】忌独自硬扛、忌闭门造车\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270301@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
-SUMMARY:⚪己卯·平｜贵人/机遇
+SUMMARY:⚪己卯 平｜学习·防口舌
 DESCRIPTION:2027-03-01 己卯日（壬寅月）\n评级：平（信号分
- 0）\n十神：己=食神\n标签：贵人/机遇\n提示：大吉/偏吉
- 日宜主动（见贵人/谈合作/落地）；防守日忌借贷担保
- 投资，护心血管睡眠肾泌尿。
+ 0）\n结构：己=食神\n标签：贵人/机遇\n\n【今日主题】
+ 印星贵人·宜学\n【宜】\n· 己土湿土：节奏放慢，别硬
+ 撑\n· 学习、看课、写材料\n· 请教长辈/老师\n· 温和有
+ 氧\n【忌】卯子刑：忌争执、忌情绪对话\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270302@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
-SUMMARY:🌧庚辰·偏凶｜机遇
+SUMMARY:🌧庚辰 偏凶｜收尾·做减法
 DESCRIPTION:2027-03-02 庚辰日（壬寅月）\n评级：偏凶（信号
- 分-2）\n十神：庚=正财\n标签：机遇\n提示：大吉/偏吉日
- 宜主动（见贵人/谈合作/落地）；防守日忌借贷担保投
- 资，护心血管睡眠肾泌尿。
+ 分-2）\n结构：庚=正财\n标签：机遇\n\n【今日主题】湿
+ 土水旺·宜收\n【宜】\n· 财星透干：与钱相关的事优先\
+ n· 收尾、归档、做减法\n· 轻活动，别加练\n· 早睡\n【
+ 忌】辰辰刑：忌反复纠缠同一件事、忌大额决策\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270303@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-SUMMARY:🌤辛巳·偏吉｜冲/机遇
+SUMMARY:🌤辛巳 偏吉｜谈合作
 DESCRIPTION:2027-03-03 辛巳日（壬寅月）\n评级：偏吉（信号
- 分1）\n十神：辛=偏财；巳亥冲·帝旺根（动中帮身）\n
- 标签：冲/机遇\n提示：大吉/偏吉日宜主动（见贵人/谈
- 合作/落地）；防守日忌借贷担保投资，护心血管睡眠肾
- 泌尿。
+ 分1）\n结构：辛=偏财；巳亥冲·帝旺根（动中帮身）\n
+ 标签：冲/机遇\n\n【今日主题】财局引动·宜谈合作\n【
+ 宜】\n· 财星透干：与钱相关的事优先\n· 谈合作（尤其
+ 属蛇、属鸡的人）\n· 供应商/加盟条件沟通\n· 帝旺帮
+ 身，宜主动出击\n【忌】巳亥冲：忌远行奔波、忌与人
+ 硬碰\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270304@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
-SUMMARY:🌤壬午·偏吉｜冲动
+SUMMARY:🌤壬午 偏吉｜硬任务/挑战
 DESCRIPTION:2027-03-04 壬午日（壬寅月）\n评级：偏吉（信号
- 分1）\n十神：壬=正官；子午冲·禄根逢冲（变动/桃花，
- 动中得机）\n标签：冲动\n提示：大吉/偏吉日宜主动（
- 见贵人/谈合作/落地）；防守日忌借贷担保投资，护心
- 血管睡眠肾泌尿。
+ 分1）\n结构：壬=正官；子午冲·禄根逢冲（变动/桃花，
+ 动中得机）\n标签：冲动\n\n【今日主题】冲开七杀·硬
+ 任务窗口\n【宜】\n· 官杀透干：压力管控，别接新担子
+ \n· 需要一鼓作气的硬任务（12/10 同结构）\n· 体能挑战
+ /长距离训练\n· 深度工作，趁没人打扰\n【忌】忌当晚
+ 熬夜复盘——白天用掉，晚上早睡\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270305@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
-SUMMARY:⚪癸未·平｜开财库/食神制杀/机遇
+SUMMARY:⚪癸未 平｜动钱/定投
 DESCRIPTION:2027-03-05 癸未日（壬寅月）\n评级：平（信号分
- 0）\n十神：癸=七杀；丑未冲·开财库（钱财/资产大进大
+ 0）\n结构：癸=七杀；丑未冲·开财库（钱财/资产大进大
  出）；未土制癸杀（压力被制，可用）\n标签：开财库/
- 食神制杀/机遇\n提示：大吉/偏吉日宜主动（见贵人/谈
- 合作/落地）；防守日忌借贷担保投资，护心血管睡眠肾
- 泌尿。
+ 食神制杀/机遇\n\n【今日主题】冲开财库·宜动钱\n【宜
+ 】\n· 官杀透干：压力管控，别接新担子\n· 资金落定、
+ 定投加仓、大额支出\n· 开店预算与投入决策\n· 资产/
+ 账目梳理\n【忌】忌把钱借出去、忌情绪化消费\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270306@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
-SUMMARY:💧甲申·凶·防守｜防守/天乙/贵人
+SUMMARY:💧甲申 凶·防守｜静守·忌投资
 DESCRIPTION:2027-03-06 甲申日（癸卯月）\n评级：凶·防守（
- 信号分-3）\n十神：甲=正印；申子辰三合水局成·七杀会
+ 信号分-3）\n结构：甲=正印；申子辰三合水局成·七杀会
  局攻身（重防守，忌借贷担保投资）\n标签：防守/天乙/
- 贵人\n提示：大吉/偏吉日宜主动（见贵人/谈合作/落地
- ）；防守日忌借贷担保投资，护心血管睡眠肾泌尿。
+ 贵人\n\n【今日主题】防守·水局攻身\n【宜】\n· 印星透
+ 干：学习/考试/文书最有力\n· 休息、复盘、整理资料\n
+ · 轻量活动/散步\n· 早睡，护心血管与肾泌尿\n【忌】
+ 忌借贷担保投资签约、忌摊牌、忌熬夜生冷\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270307@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
-SUMMARY:⚪乙酉·平｜天乙/贵人
+SUMMARY:⚪乙酉 平｜办证·谈钱
 DESCRIPTION:2027-03-07 乙酉日（癸卯月）\n评级：平（信号分
- 0）\n十神：乙=偏印\n标签：天乙/贵人\n提示：大吉/偏吉
- 日宜主动（见贵人/谈合作/落地）；防守日忌借贷担保
- 投资，护心血管睡眠肾泌尿。
+ 0）\n结构：乙=偏印\n标签：天乙/贵人\n\n【今日主题】
+ 财局+天乙·宜文书\n【宜】\n· 印星透干：学习/考试/文
+ 书最有力\n· 办证件/签证/文书类事项\n· 谈钱、对账、
+ 下单\n· 找属鸡的人聊合作\n【忌】忌贪多铺摊子（财旺
+ 易坏印）\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270308@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
-SUMMARY:🔥丙戌·大吉｜刑/贵人/机遇
+SUMMARY:🔥丙戌 大吉｜落地·取土
 DESCRIPTION:2027-03-08 丙戌日（癸卯月）\n评级：大吉（信号
- 分3）\n十神：丙=劫财；戌丑刑·燥土火库（利落地，防
- 文书摩擦）\n标签：刑/贵人/机遇\n提示：大吉/偏吉日宜
- 主动（见贵人/谈合作/落地）；防守日忌借贷担保投资
- ，护心血管睡眠肾泌尿。
+ 分3）\n结构：丙=劫财；戌丑刑·燥土火库（利落地，防
+ 文书摩擦）\n标签：刑/贵人/机遇\n\n【今日主题】燥土
+ 火库·宜落地\n【宜】\n· 比劫帮身：自己出面、主动争
+ 取\n· 实地考察、选址、动土取土\n· 把方案变成动作\n
+ · 体力型执行工作\n【忌】戌丑刑：忌签合同/文书定稿
+ ，防口舌摩擦\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270309@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
-SUMMARY:⚪丁亥·平｜天乙/贵人/水旺
+SUMMARY:⚪丁亥 平｜静守·护腰肾
 DESCRIPTION:2027-03-09 丁亥日（癸卯月）\n评级：平（信号分
- 0）\n十神：丁=比肩\n标签：天乙/贵人/水旺\n提示：大吉
- /偏吉日宜主动（见贵人/谈合作/落地）；防守日忌借贷
- 担保投资，护心血管睡眠肾泌尿。
+ 0）\n结构：丁=比肩\n标签：天乙/贵人/水旺\n\n【今日主
+ 题】水旺·宜静\n【宜】\n· 比劫帮身：自己出面、主动
+ 争取\n· 室内静态工作、整理归档\n· 温和拉伸、早睡\n
+ · 喝温水，护腰肾\n【忌】忌大额支出与担保、忌冷饮
+ 久坐、忌熬夜\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270310@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
-SUMMARY:🌧戊子·偏凶｜天乙/机遇/水旺
+SUMMARY:🌧戊子 偏凶｜静守·早睡
 DESCRIPTION:2027-03-10 戊子日（癸卯月）\n评级：偏凶（信号
- 分-1）\n十神：戊=伤官\n标签：天乙/机遇/水旺\n提示：
- 大吉/偏吉日宜主动（见贵人/谈合作/落地）；防守日忌
- 借贷担保投资，护心血管睡眠肾泌尿。
+ 分-1）\n结构：戊=伤官\n标签：天乙/机遇/水旺\n\n【今日
+ 主题】水旺·宜静\n【宜】\n· 伤官透干：输出/表达/技
+ 艺变现\n· 室内静态工作、整理归档\n· 温和拉伸、早睡
+ \n· 喝温水，护腰肾\n【忌】忌大额支出与担保、忌冷饮
+ 久坐、忌熬夜\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270311@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
-SUMMARY:🌧己丑·偏凶｜机遇
+SUMMARY:🌧己丑 偏凶｜梳理·勿定论
 DESCRIPTION:2027-03-11 己丑日（癸卯月）\n评级：偏凶（信号
- 分-2）\n十神：己=食神\n标签：机遇\n提示：大吉/偏吉日
- 宜主动（见贵人/谈合作/落地）；防守日忌借贷担保投
- 资，护心血管睡眠肾泌尿。
+ 分-2）\n结构：己=食神\n标签：机遇\n\n【今日主题】夫
+ 妻宫伏吟·宜梳理\n【宜】\n· 己土湿土：节奏放慢，别
+ 硬撑\n· 把感情/钱的想法写下来梳理\n· 沟通规划，不
+ 做定论\n· 独处安静，减少反复内耗\n【忌】忌摊牌逼表
+ 态、忌定重大结论（丑月尤甚）\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270312@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
-SUMMARY:🌤庚寅·偏吉｜贵人/机遇
+SUMMARY:🌤庚寅 偏吉｜见贵人·谈事
 DESCRIPTION:2027-03-12 庚寅日（癸卯月）\n评级：偏吉（信号
- 分1）\n十神：庚=正财；寅亥合木·化杀为印（贵人解围
- ）\n标签：贵人/机遇\n提示：大吉/偏吉日宜主动（见贵
- 人/谈合作/落地）；防守日忌借贷担保投资，护心血管
- 睡眠肾泌尿。
+ 分1）\n结构：庚=正财；寅亥合木·化杀为印（贵人解围
+ ）\n标签：贵人/机遇\n\n【今日主题】贵人解围·宜见人\
+ n【宜】\n· 财星透干：与钱相关的事优先\n· 见贵人、
+ 请教前辈、谈合作\n· 谈价钱、定服务\n· 启动需要他人
+ 帮忙的事\n【忌】忌独自硬扛、忌闭门造车\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270313@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:⚪辛卯·平｜贵人/机遇
+SUMMARY:⚪辛卯 平｜学习·防口舌
 DESCRIPTION:2027-03-13 辛卯日（癸卯月）\n评级：平（信号分
- 0）\n十神：辛=偏财\n标签：贵人/机遇\n提示：大吉/偏吉
- 日宜主动（见贵人/谈合作/落地）；防守日忌借贷担保
- 投资，护心血管睡眠肾泌尿。
+ 0）\n结构：辛=偏财\n标签：贵人/机遇\n\n【今日主题】
+ 印星贵人·宜学\n【宜】\n· 财星透干：与钱相关的事优
+ 先\n· 学习、看课、写材料\n· 请教长辈/老师\n· 温和有
+ 氧\n【忌】卯子刑：忌争执、忌情绪对话\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270314@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
-SUMMARY:🌧壬辰·偏凶
+SUMMARY:🌧壬辰 偏凶｜收尾·做减法
 DESCRIPTION:2027-03-14 壬辰日（癸卯月）\n评级：偏凶（信号
- 分-2）\n十神：壬=正官\n标签：—\n提示：大吉/偏吉日宜
- 主动（见贵人/谈合作/落地）；防守日忌借贷担保投资
- ，护心血管睡眠肾泌尿。
+ 分-2）\n结构：壬=正官\n标签：—\n\n【今日主题】湿土
+ 水旺·宜收\n【宜】\n· 官杀透干：压力管控，别接新担
+ 子\n· 收尾、归档、做减法\n· 轻活动，别加练\n· 早睡\
+ n【忌】辰辰刑：忌反复纠缠同一件事、忌大额决策\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270315@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
-SUMMARY:⚪癸巳·平｜冲
+SUMMARY:⚪癸巳 平｜谈合作
 DESCRIPTION:2027-03-15 癸巳日（癸卯月）\n评级：平（信号分
- 0）\n十神：癸=七杀；巳亥冲·帝旺根（动中帮身）\n标
- 签：冲\n提示：大吉/偏吉日宜主动（见贵人/谈合作/落
- 地）；防守日忌借贷担保投资，护心血管睡眠肾泌尿。
+ 0）\n结构：癸=七杀；巳亥冲·帝旺根（动中帮身）\n标
+ 签：冲\n\n【今日主题】财局引动·宜谈合作\n【宜】\n· 
+ 官杀透干：压力管控，别接新担子\n· 谈合作（尤其属
+ 蛇、属鸡的人）\n· 供应商/加盟条件沟通\n· 帝旺帮身
+ ，宜主动出击\n【忌】巳亥冲：忌远行奔波、忌与人硬
+ 碰\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wuke-fortune-20270316@lobster
-DTSTAMP:20261217T071332Z
+DTSTAMP:20261219T144916Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
-SUMMARY:🔥甲午·大吉｜冲动/贵人
+SUMMARY:🔥甲午 大吉｜硬任务/挑战
 DESCRIPTION:2027-03-16 甲午日（癸卯月）\n评级：大吉（信号
- 分3）\n十神：甲=正印；子午冲·禄根逢冲（变动/桃花，
- 动中得机）\n标签：冲动/贵人\n提示：大吉/偏吉日宜主
- 动（见贵人/谈合作/落地）；防守日忌借贷担保投资，
- 护心血管睡眠肾泌尿。
+ 分3）\n结构：甲=正印；子午冲·禄根逢冲（变动/桃花，
+ 动中得机）\n标签：冲动/贵人\n\n【今日主题】冲开七杀
+ ·硬任务窗口\n【宜】\n· 印星透干：学习/考试/文书最
+ 有力\n· 需要一鼓作气的硬任务（12/10 同结构）\n· 体能
+ 挑战/长距离训练\n· 深度工作，趁没人打扰\n【忌】忌
+ 当晚熬夜复盘——白天用掉，晚上早睡\n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wuke-fortune-20270317@lobster
+DTSTAMP:20261219T144916Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:🌤乙未 偏吉｜动钱/定投
+DESCRIPTION:2027-03-17 乙未日（癸卯月）\n评级：偏吉（信号
+ 分2）\n结构：乙=偏印；丑未冲·开财库（钱财/资产大进
+ 大出）\n标签：开财库/贵人/机遇\n\n【今日主题】冲开
+ 财库·宜动钱\n【宜】\n· 印星透干：学习/考试/文书最
+ 有力\n· 资金落定、定投加仓、大额支出\n· 开店预算与
+ 投入决策\n· 资产/账目梳理\n【忌】忌把钱借出去、忌
+ 情绪化消费\n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wuke-fortune-20270318@lobster
+DTSTAMP:20261219T144916Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:💧丙申 凶·防守｜静守·忌投资
+DESCRIPTION:2027-03-18 丙申日（癸卯月）\n评级：凶·防守（
+ 信号分-2）\n结构：丙=劫财；申子辰三合水局成·七杀会
+ 局攻身（重防守，忌借贷担保投资）\n标签：防守/天乙/
+ 贵人\n\n【今日主题】防守·水局攻身\n【宜】\n· 比劫帮
+ 身：自己出面、主动争取\n· 休息、复盘、整理资料\n· 
+ 轻量活动/散步\n· 早睡，护心血管与肾泌尿\n【忌】忌
+ 借贷担保投资签约、忌摊牌、忌熬夜生冷\n
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
